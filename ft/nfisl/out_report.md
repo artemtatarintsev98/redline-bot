@@ -1,8 +1,8 @@
-# nfisl (demo) — 2026-11-30 22:32 UTC
+# nfisl (demo) — 2026-11-30 22:52 UTC
 
 **Balance:** 1022.73 USDT (start 1000, +22.73, +2.27%)
 **Closed trades:** 11, wins 11 (100%)
-**Open now:** 1
+**Open now:** 2
 
 | Pair | Opened | Closed | Profit | Reason |
 |---|---|---|---|---|
@@ -18,3 +18,4 @@
 | PROM/USDT | 2026-11-22 16:40 | 2026-11-22 16:40 | +2.88 | exit_long_normal_u_2 ( 1 ) |
 | PROM/USDT | 2026-11-22 18:00 | 2026-11-22 19:31 | +1.19 | exit_profit_long_normal_t_0_1_m ( 3 ) |
 | MOVE/USDT | 2026-11-26 06:20 | 2026-11-26 07:17 | +1.35 | exit_profit_long_normal_t_1_1_m ( 5 ) |
+| VANA/USDT | 2026-11-30 22:45 | open | +0.00 |  |
