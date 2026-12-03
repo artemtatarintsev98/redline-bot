@@ -1,8 +1,8 @@
-# nfisl (demo) — 2026-12-03 17:25 UTC
+# nfisl (demo) — 2026-12-03 17:45 UTC
 
-**Balance:** 1040.58 USDT (start 1000, +40.58, +4.06%)
-**Closed trades:** 16, wins 16 (100%)
-**Open now:** 2
+**Balance:** 1040.84 USDT (start 1000, +40.84, +4.08%)
+**Closed trades:** 17, wins 17 (100%)
+**Open now:** 1
 
 | Pair | Opened | Closed | Profit | Reason |
 |---|---|---|---|---|
@@ -20,4 +20,4 @@
 | ADA/USDT | 2026-12-03 12:10 | 2026-12-03 12:17 | +1.46 | exit_long_tc_u_1 ( 145 ) |
 | TIA/USDT | 2026-12-03 12:10 | 2026-12-03 12:16 | +1.42 | exit_long_tc_u_1 ( 145 ) |
 | ARB/USDT | 2026-12-03 12:13 | 2026-12-03 14:07 | +7.67 | exit_long_tc_d_6_1 ( 145 ) |
-| ALGO/USDT | 2026-12-03 16:40 | open | +0.00 |  |
+| ALGO/USDT | 2026-12-03 16:40 | 2026-12-03 17:32 | +0.26 | exit_profit_long_tc_t_0_1_m ( 141 ) |
