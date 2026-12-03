@@ -1,13 +1,11 @@
-# nfisl (demo) — 2026-12-03 11:59 UTC
+# nfisl (demo) — 2026-12-03 12:19 UTC
 
-**Balance:** 1030.03 USDT (start 1000, +30.03, +3.00%)
-**Closed trades:** 13, wins 13 (100%)
-**Open now:** 1
+**Balance:** 1032.91 USDT (start 1000, +32.91, +3.29%)
+**Closed trades:** 15, wins 15 (100%)
+**Open now:** 2
 
 | Pair | Opened | Closed | Profit | Reason |
 |---|---|---|---|---|
-| BMT/USDT | 2026-11-14 07:45 | 2026-11-14 09:30 | +2.27 | exit_long_rebuy_d_5_1 ( 63 ) |
-| KAVA/USDT | 2026-11-14 10:28 | 2026-11-14 10:28 | +1.92 | exit_long_normal_u_1 ( 1 ) |
 | KAVA/USDT | 2026-11-14 10:30 | open | +0.00 |  |
 | INJ/USDT | 2026-11-14 16:45 | 2026-11-14 17:40 | +5.94 | exit_long_normal_d_3_2 ( 5 ) |
 | ASTER/USDT | 2026-11-14 19:50 | 2026-11-14 19:50 | +0.54 | exit_long_normal_u_0 ( 2 4 ) |
@@ -20,3 +18,6 @@
 | MOVE/USDT | 2026-11-26 06:20 | 2026-11-26 07:17 | +1.35 | exit_profit_long_normal_t_1_1_m ( 5 ) |
 | VANA/USDT | 2026-11-30 22:45 | 2026-12-01 07:25 | +5.85 | exit_long_quick_q_1 ( 47 ) |
 | APE/USDT | 2026-12-02 19:00 | 2026-12-02 19:01 | +1.44 | exit_long_quick_u_1 ( 41 ) |
+| ADA/USDT | 2026-12-03 12:10 | 2026-12-03 12:17 | +1.46 | exit_long_tc_u_1 ( 145 ) |
+| TIA/USDT | 2026-12-03 12:10 | 2026-12-03 12:16 | +1.42 | exit_long_tc_u_1 ( 145 ) |
+| ARB/USDT | 2026-12-03 12:13 | open | +0.00 |  |
