@@ -1,8 +1,8 @@
-# nfisl (demo) — 2026-12-05 05:22 UTC
+# nfisl (demo) — 2026-12-05 05:42 UTC
 
-**Balance:** 1056.34 USDT (start 1000, +56.34, +5.63%)
-**Closed trades:** 26, wins 26 (100%)
-**Open now:** 5
+**Balance:** 1060.29 USDT (start 1000, +60.29, +6.03%)
+**Closed trades:** 27, wins 27 (100%)
+**Open now:** 4
 
 | Pair | Opened | Closed | Profit | Reason |
 |---|---|---|---|---|
@@ -16,7 +16,7 @@
 | ICP/USDT | 2026-12-04 22:50 | 2026-12-04 22:51 | +1.62 | exit_long_tc_u_1 ( 144 ) |
 | INJ/USDT | 2026-12-04 22:50 | 2026-12-04 22:50 | +0.27 | exit_long_normal_u_0 ( 4 143 ) |
 | SUI/USDT | 2026-12-04 22:55 | open | +0.00 |  |
-| ENA/USDT | 2026-12-04 22:55 | open | +0.00 |  |
+| ENA/USDT | 2026-12-04 22:55 | 2026-12-05 05:26 | +3.96 | exit_long_normal_d_3_2 ( 4 ) |
 | INJ/USDT | 2026-12-04 22:55 | open | +0.00 |  |
 | HYPE/USDT | 2026-12-04 23:10 | 2026-12-04 23:10 | +1.42 | exit_long_tc_u_1 ( 141 ) |
 | ALGO/USDT | 2026-12-04 23:10 | 2026-12-04 23:23 | +7.92 | exit_long_tc_d_6_1 ( 142 ) |
