@@ -1,8 +1,8 @@
-# nfisl (demo) — 2026-12-05 02:16 UTC
+# nfisl (demo) — 2026-12-05 02:36 UTC
 
-**Balance:** 1055.80 USDT (start 1000, +55.80, +5.58%)
-**Closed trades:** 25, wins 25 (100%)
-**Open now:** 6
+**Balance:** 1056.34 USDT (start 1000, +56.34, +5.63%)
+**Closed trades:** 26, wins 26 (100%)
+**Open now:** 5
 
 | Pair | Opened | Closed | Profit | Reason |
 |---|---|---|---|---|
@@ -20,4 +20,4 @@
 | INJ/USDT | 2026-12-04 22:55 | open | +0.00 |  |
 | HYPE/USDT | 2026-12-04 23:10 | 2026-12-04 23:10 | +1.42 | exit_long_tc_u_1 ( 141 ) |
 | ALGO/USDT | 2026-12-04 23:10 | 2026-12-04 23:23 | +7.92 | exit_long_tc_d_6_1 ( 142 ) |
-| ASTER/USDT | 2026-12-04 23:30 | open | +0.00 |  |
+| ASTER/USDT | 2026-12-04 23:30 | 2026-12-05 02:25 | +0.54 | exit_profit_long_quick_t_0_1_m ( 45 ) |
