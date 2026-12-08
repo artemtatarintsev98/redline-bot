@@ -1,65 +1,65 @@
-2026-12-08 11:22:04,994 - freqtrade.loggers - INFO - Enabling colorized output.
-2026-12-08 11:22:04,995 - freqtrade.loggers - INFO - Logfile configured
-2026-12-08 11:22:04,995 - freqtrade.loggers - INFO - Verbosity set to 0
-2026-12-08 11:22:04,996 - freqtrade.configuration.configuration - INFO - Runmode set to dry_run.
-2026-12-08 11:22:04,996 - freqtrade.configuration.configuration - INFO - Parameter --db-url detected ...
-2026-12-08 11:22:04,997 - freqtrade.configuration.configuration - WARNING - `force_entry_enable` RPC message enabled.
-2026-12-08 11:22:04,997 - freqtrade.configuration.configuration - INFO - Dry run is enabled
-2026-12-08 11:22:04,998 - freqtrade.configuration.configuration - INFO - Using DB: "sqlite:////freqtrade/user_data/trades.sqlite"
-2026-12-08 11:22:04,998 - freqtrade.configuration.configuration - INFO - Using max_open_trades: 12 ...
-2026-12-08 11:22:05,010 - freqtrade.configuration.configuration - INFO - Using user-data directory: /freqtrade/user_data ...
-2026-12-08 11:22:05,011 - freqtrade.configuration.directory_operations - INFO - Created data directory: None
-2026-12-08 11:22:05,012 - freqtrade.configuration.configuration - INFO - Using data directory: /freqtrade/user_data/data/binance ...
-2026-12-08 11:22:05,013 - freqtrade.exchange.check_exchange - INFO - Checking exchange...
-2026-12-08 11:22:05,029 - freqtrade.exchange.check_exchange - INFO - Exchange "binance" is officially supported by the Freqtrade development team.
-2026-12-08 11:22:05,029 - freqtrade.configuration.configuration - INFO - Using pairlist from configuration.
-2026-12-08 11:22:05,030 - freqtrade.exchange.exchange - INFO - Instance is running with dry_run enabled
-2026-12-08 11:22:05,031 - freqtrade.exchange.exchange - INFO - Using CCXT 4.5.94
-2026-12-08 11:22:05,031 - freqtrade.exchange.exchange - INFO - Applying additional ccxt config: {'enableRateLimit': True, 'rateLimit': 60, 'options': {'brokerId': None, 'partner': {'spot': {'id': None, 'key': None}, 'future': {'id': None, 'key': None}}, 'fetchMarkets': {'types': ['spot']}}, 'urls': {'api': {'public': 'https://data-api.binance.vision/api/v3'}}}
-2026-12-08 11:22:05,035 - freqtrade.exchange.exchange - INFO - Applying additional ccxt config: {'enableRateLimit': True, 'rateLimit': 60, 'options': {'brokerId': None, 'partner': {'spot': {'id': None, 'key': None}, 'future': {'id': None, 'key': None}}, 'fetchMarkets': {'types': ['spot']}}, 'urls': {'api': {'public': 'https://data-api.binance.vision/api/v3'}}}
-2026-12-08 11:22:05,039 - freqtrade.exchange.exchange - INFO - Using Exchange "Binance"
-2026-12-08 11:22:07,789 - freqtrade.exchange.exchange - INFO - Time offset to Binance is -248ms.
-2026-12-08 11:22:07,789 - freqtrade.resolvers.exchange_resolver - INFO - Using resolved exchange class 'Binance' ...
-2026-12-08 11:22:08,422 - freqtrade.resolvers.iresolver - INFO - Using resolved strategy NostalgiaForInfinityX8 from '/freqtrade/user_data/strategies/NostalgiaForInfinityX8.py'...
-2026-12-08 11:22:08,425 - freqtrade.strategy.hyper - INFO - Found no parameter file.
-2026-12-08 11:22:08,426 - freqtrade.resolvers.strategy_resolver - INFO - Override strategy 'timeframe' with value from the configuration: 5m.
-2026-12-08 11:22:08,427 - freqtrade.resolvers.strategy_resolver - INFO - Override strategy 'order_types' with value from the configuration: {'entry': 'limit', 'exit': 'limit', 'emergency_exit': 'limit', 'force_entry': 'limit', 'force_exit': 'limit', 'stoploss': 'limit', 'stoploss_on_exchange': False, 'stoploss_on_exchange_interval': 60, 'stoploss_on_exchange_limit_ratio': 0.99}.
-2026-12-08 11:22:08,427 - freqtrade.resolvers.strategy_resolver - INFO - Override strategy 'stake_currency' with value from the configuration: USDT.
-2026-12-08 11:22:08,428 - freqtrade.resolvers.strategy_resolver - INFO - Override strategy 'stake_amount' with value from the configuration: unlimited.
-2026-12-08 11:22:08,428 - freqtrade.resolvers.strategy_resolver - INFO - Override strategy 'unfilledtimeout' with value from the configuration: {'entry': 3, 'exit': 2, 'exit_timeout_count': 0, 'unit': 'minutes'}.
-2026-12-08 11:22:08,429 - freqtrade.resolvers.strategy_resolver - INFO - Override strategy 'max_open_trades' with value from the configuration: 12.
-2026-12-08 11:22:08,429 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using minimal_roi: {}
-2026-12-08 11:22:08,430 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using timeframe: 5m
-2026-12-08 11:22:08,430 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using stoploss: -0.99
-2026-12-08 11:22:08,431 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using trailing_stop: False
-2026-12-08 11:22:08,431 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using trailing_stop_positive: 0.01
-2026-12-08 11:22:08,431 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using trailing_stop_positive_offset: 0.03
-2026-12-08 11:22:08,432 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using trailing_only_offset_is_reached: True
-2026-12-08 11:22:08,432 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using use_custom_stoploss: False
-2026-12-08 11:22:08,433 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using process_only_new_candles: True
-2026-12-08 11:22:08,433 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using order_types: {'entry': 'limit', 'exit': 'limit', 'emergency_exit': 'limit', 'force_entry': 'limit', 'force_exit': 'limit', 'stoploss': 'limit', 'stoploss_on_exchange': False, 'stoploss_on_exchange_interval': 60, 'stoploss_on_exchange_limit_ratio': 0.99}
-2026-12-08 11:22:08,434 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using order_time_in_force: {'entry': 'GTC', 'exit': 'GTC'}
-2026-12-08 11:22:08,434 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using stake_currency: USDT
-2026-12-08 11:22:08,435 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using stake_amount: unlimited
-2026-12-08 11:22:08,435 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using startup_candle_count: 800
-2026-12-08 11:22:08,436 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using unfilledtimeout: {'entry': 3, 'exit': 2, 'exit_timeout_count': 0, 'unit': 'minutes'}
-2026-12-08 11:22:08,436 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using use_exit_signal: True
-2026-12-08 11:22:08,436 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using exit_profit_only: False
-2026-12-08 11:22:08,437 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using ignore_roi_if_entry_signal: True
-2026-12-08 11:22:08,437 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using exit_profit_offset: 0.0
-2026-12-08 11:22:08,438 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using disable_dataframe_checks: False
-2026-12-08 11:22:08,438 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using ignore_buying_expired_candle_after: 0
-2026-12-08 11:22:08,439 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using position_adjustment_enable: True
-2026-12-08 11:22:08,439 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using max_entry_position_adjustment: -1
-2026-12-08 11:22:08,440 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using max_open_trades: 12
-2026-12-08 11:22:08,440 - freqtrade.configuration.config_validation - INFO - Validating configuration ...
-2026-12-08 11:22:08,461 - freqtrade.freqtradebot - INFO - Cleaning up modules ...
-2026-12-08 11:22:08,485 - freqtrade.freqtradebot - WARNING - Exception during cleanup: DatabaseError (sqlite3.DatabaseError) database disk image is malformed
+2026-12-08 17:08:10,739 - freqtrade.loggers - INFO - Enabling colorized output.
+2026-12-08 17:08:10,739 - freqtrade.loggers - INFO - Logfile configured
+2026-12-08 17:08:10,740 - freqtrade.loggers - INFO - Verbosity set to 0
+2026-12-08 17:08:10,740 - freqtrade.configuration.configuration - INFO - Runmode set to dry_run.
+2026-12-08 17:08:10,740 - freqtrade.configuration.configuration - INFO - Parameter --db-url detected ...
+2026-12-08 17:08:10,741 - freqtrade.configuration.configuration - WARNING - `force_entry_enable` RPC message enabled.
+2026-12-08 17:08:10,741 - freqtrade.configuration.configuration - INFO - Dry run is enabled
+2026-12-08 17:08:10,741 - freqtrade.configuration.configuration - INFO - Using DB: "sqlite:////freqtrade/user_data/trades.sqlite"
+2026-12-08 17:08:10,741 - freqtrade.configuration.configuration - INFO - Using max_open_trades: 12 ...
+2026-12-08 17:08:10,749 - freqtrade.configuration.configuration - INFO - Using user-data directory: /freqtrade/user_data ...
+2026-12-08 17:08:10,749 - freqtrade.configuration.directory_operations - INFO - Created data directory: None
+2026-12-08 17:08:10,749 - freqtrade.configuration.configuration - INFO - Using data directory: /freqtrade/user_data/data/binance ...
+2026-12-08 17:08:10,750 - freqtrade.exchange.check_exchange - INFO - Checking exchange...
+2026-12-08 17:08:10,762 - freqtrade.exchange.check_exchange - INFO - Exchange "binance" is officially supported by the Freqtrade development team.
+2026-12-08 17:08:10,762 - freqtrade.configuration.configuration - INFO - Using pairlist from configuration.
+2026-12-08 17:08:10,763 - freqtrade.exchange.exchange - INFO - Instance is running with dry_run enabled
+2026-12-08 17:08:10,763 - freqtrade.exchange.exchange - INFO - Using CCXT 4.5.94
+2026-12-08 17:08:10,763 - freqtrade.exchange.exchange - INFO - Applying additional ccxt config: {'enableRateLimit': True, 'rateLimit': 60, 'options': {'brokerId': None, 'partner': {'spot': {'id': None, 'key': None}, 'future': {'id': None, 'key': None}}, 'fetchMarkets': {'types': ['spot']}}, 'urls': {'api': {'public': 'https://data-api.binance.vision/api/v3'}}}
+2026-12-08 17:08:10,766 - freqtrade.exchange.exchange - INFO - Applying additional ccxt config: {'enableRateLimit': True, 'rateLimit': 60, 'options': {'brokerId': None, 'partner': {'spot': {'id': None, 'key': None}, 'future': {'id': None, 'key': None}}, 'fetchMarkets': {'types': ['spot']}}, 'urls': {'api': {'public': 'https://data-api.binance.vision/api/v3'}}}
+2026-12-08 17:08:10,769 - freqtrade.exchange.exchange - INFO - Using Exchange "Binance"
+2026-12-08 17:08:13,062 - freqtrade.exchange.exchange - INFO - Time offset to Binance is -227ms.
+2026-12-08 17:08:13,063 - freqtrade.resolvers.exchange_resolver - INFO - Using resolved exchange class 'Binance' ...
+2026-12-08 17:08:13,535 - freqtrade.resolvers.iresolver - INFO - Using resolved strategy NostalgiaForInfinityX8 from '/freqtrade/user_data/strategies/NostalgiaForInfinityX8.py'...
+2026-12-08 17:08:13,537 - freqtrade.strategy.hyper - INFO - Found no parameter file.
+2026-12-08 17:08:13,538 - freqtrade.resolvers.strategy_resolver - INFO - Override strategy 'timeframe' with value from the configuration: 5m.
+2026-12-08 17:08:13,538 - freqtrade.resolvers.strategy_resolver - INFO - Override strategy 'order_types' with value from the configuration: {'entry': 'limit', 'exit': 'limit', 'emergency_exit': 'limit', 'force_entry': 'limit', 'force_exit': 'limit', 'stoploss': 'limit', 'stoploss_on_exchange': False, 'stoploss_on_exchange_interval': 60, 'stoploss_on_exchange_limit_ratio': 0.99}.
+2026-12-08 17:08:13,539 - freqtrade.resolvers.strategy_resolver - INFO - Override strategy 'stake_currency' with value from the configuration: USDT.
+2026-12-08 17:08:13,539 - freqtrade.resolvers.strategy_resolver - INFO - Override strategy 'stake_amount' with value from the configuration: unlimited.
+2026-12-08 17:08:13,539 - freqtrade.resolvers.strategy_resolver - INFO - Override strategy 'unfilledtimeout' with value from the configuration: {'entry': 3, 'exit': 2, 'exit_timeout_count': 0, 'unit': 'minutes'}.
+2026-12-08 17:08:13,540 - freqtrade.resolvers.strategy_resolver - INFO - Override strategy 'max_open_trades' with value from the configuration: 12.
+2026-12-08 17:08:13,540 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using minimal_roi: {}
+2026-12-08 17:08:13,540 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using timeframe: 5m
+2026-12-08 17:08:13,540 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using stoploss: -0.99
+2026-12-08 17:08:13,541 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using trailing_stop: False
+2026-12-08 17:08:13,541 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using trailing_stop_positive: 0.01
+2026-12-08 17:08:13,541 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using trailing_stop_positive_offset: 0.03
+2026-12-08 17:08:13,541 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using trailing_only_offset_is_reached: True
+2026-12-08 17:08:13,542 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using use_custom_stoploss: False
+2026-12-08 17:08:13,542 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using process_only_new_candles: True
+2026-12-08 17:08:13,542 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using order_types: {'entry': 'limit', 'exit': 'limit', 'emergency_exit': 'limit', 'force_entry': 'limit', 'force_exit': 'limit', 'stoploss': 'limit', 'stoploss_on_exchange': False, 'stoploss_on_exchange_interval': 60, 'stoploss_on_exchange_limit_ratio': 0.99}
+2026-12-08 17:08:13,542 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using order_time_in_force: {'entry': 'GTC', 'exit': 'GTC'}
+2026-12-08 17:08:13,543 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using stake_currency: USDT
+2026-12-08 17:08:13,543 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using stake_amount: unlimited
+2026-12-08 17:08:13,543 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using startup_candle_count: 800
+2026-12-08 17:08:13,543 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using unfilledtimeout: {'entry': 3, 'exit': 2, 'exit_timeout_count': 0, 'unit': 'minutes'}
+2026-12-08 17:08:13,543 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using use_exit_signal: True
+2026-12-08 17:08:13,544 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using exit_profit_only: False
+2026-12-08 17:08:13,544 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using ignore_roi_if_entry_signal: True
+2026-12-08 17:08:13,544 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using exit_profit_offset: 0.0
+2026-12-08 17:08:13,544 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using disable_dataframe_checks: False
+2026-12-08 17:08:13,545 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using ignore_buying_expired_candle_after: 0
+2026-12-08 17:08:13,545 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using position_adjustment_enable: True
+2026-12-08 17:08:13,545 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using max_entry_position_adjustment: -1
+2026-12-08 17:08:13,545 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using max_open_trades: 12
+2026-12-08 17:08:13,546 - freqtrade.configuration.config_validation - INFO - Validating configuration ...
+2026-12-08 17:08:13,560 - freqtrade.freqtradebot - INFO - Cleaning up modules ...
+2026-12-08 17:08:13,574 - freqtrade.freqtradebot - WARNING - Exception during cleanup: DatabaseError (sqlite3.DatabaseError) database disk image is malformed
 [SQL: SELECT trades.id, trades.exchange, trades.pair, trades.base_currency, trades.stake_currency, trades.is_open, trades.fee_open, trades.fee_open_cost, trades.fee_open_currency, trades.fee_close, trades.fee_close_cost, trades.fee_close_currency, trades.open_rate, trades.open_rate_requested, trades.open_trade_value, trades.close_rate, trades.close_rate_requested, trades.realized_profit, trades.close_profit, trades.close_profit_abs, trades.stake_amount, trades.max_stake_amount, trades.amount, trades.amount_requested, trades.open_date, trades.close_date, trades.stop_loss, trades.stop_loss_pct, trades.initial_stop_loss, trades.initial_stop_loss_pct, trades.is_stop_loss_trailing, trades.max_rate, trades.min_rate, trades.exit_reason, trades.exit_order_status, trades.strategy, trades.enter_tag, trades.timeframe, trades.trading_mode, trades.amount_precision, trades.price_precision, trades.precision_mode, trades.precision_mode_price, trades.contract_size, trades.leverage, trades.is_short, trades.liquidation_price, trades.interest_rate, trades.funding_fees, trades.funding_fee_running, trades.record_version 
 FROM trades 
 WHERE trades.is_open IS 1]
 (Background on this error at: https://sqlalche.me/e/21/4xp6)
-2026-12-08 11:22:08,738 - freqtrade - ERROR - Fatal exception!
+2026-12-08 17:08:13,826 - freqtrade - ERROR - Fatal exception!
 Traceback (most recent call last):
   File "/freqtrade/freqtrade/main.py", line 52, in main
     return_code = args["func"](args)
