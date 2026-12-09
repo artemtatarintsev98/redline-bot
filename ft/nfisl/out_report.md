@@ -1,12 +1,11 @@
-# nfisl (demo) — 2026-12-09 15:52 UTC
+# nfisl (demo) — 2026-12-09 16:12 UTC
 
 **Balance:** 1067.75 USDT (start 1000, +67.75, +6.77%)
 **Closed trades:** 30, wins 30 (100%)
-**Open now:** 2
+**Open now:** 3
 
 | Pair | Opened | Closed | Profit | Reason |
 |---|---|---|---|---|
-| ALGO/USDT | 2026-12-03 16:40 | 2026-12-03 17:32 | +0.26 | exit_profit_long_tc_t_0_1_m ( 141 ) |
 | UNI/USDT | 2026-12-04 07:55 | open | +0.00 |  |
 | ALGO/USDT | 2026-12-04 07:55 | 2026-12-04 08:37 | +0.40 | exit_profit_long_rebuy_t_0_1_m ( 64 ) |
 | ALGO/USDT | 2026-12-04 19:00 | 2026-12-04 20:46 | +0.58 | exit_profit_long_tc_t_0_1_m ( 144 ) |
@@ -21,3 +20,4 @@
 | ALGO/USDT | 2026-12-04 23:10 | 2026-12-04 23:23 | +7.92 | exit_long_tc_d_6_1 ( 142 ) |
 | ASTER/USDT | 2026-12-04 23:30 | 2026-12-05 02:25 | +0.54 | exit_profit_long_quick_t_0_1_m ( 45 ) |
 | WIN/USDT | 2026-12-09 02:48 | 2026-12-09 05:01 | +0.97 | exit_profit_long_scalp_t_0_1_m ( 163 ) |
+| FF/USDT | 2026-12-09 15:55 | open | +0.00 |  |
