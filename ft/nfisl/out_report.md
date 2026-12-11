@@ -1,8 +1,8 @@
-# nfisl (demo) — 2026-12-11 11:21 UTC
+# nfisl (demo) — 2026-12-11 11:41 UTC
 
-**Balance:** 1067.75 USDT (start 1000, +67.75, +6.77%)
-**Closed trades:** 30, wins 30 (100%)
-**Open now:** 4
+**Balance:** 1068.55 USDT (start 1000, +68.55, +6.86%)
+**Closed trades:** 31, wins 31 (100%)
+**Open now:** 3
 
 | Pair | Opened | Closed | Profit | Reason |
 |---|---|---|---|---|
@@ -20,4 +20,4 @@
 | ASTER/USDT | 2026-12-04 23:30 | 2026-12-05 02:25 | +0.54 | exit_profit_long_quick_t_0_1_m ( 45 ) |
 | WIN/USDT | 2026-12-09 02:48 | 2026-12-09 05:01 | +0.97 | exit_profit_long_scalp_t_0_1_m ( 163 ) |
 | FF/USDT | 2026-12-09 15:55 | open | +0.00 |  |
-| APE/USDT | 2026-12-11 07:10 | open | +0.00 |  |
+| APE/USDT | 2026-12-11 07:10 | 2026-12-11 11:39 | +0.81 | exit_profit_long_tc_t_0_1_m ( 145 ) |
