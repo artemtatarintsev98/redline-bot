@@ -1,8 +1,8 @@
-# nfisl (demo) — 2026-12-12 18:33 UTC
+# nfisl (demo) — 2026-12-12 18:53 UTC
 
-**Balance:** 1068.55 USDT (start 1000, +68.55, +6.86%)
-**Closed trades:** 31, wins 31 (100%)
-**Open now:** 5
+**Balance:** 1069.23 USDT (start 1000, +69.23, +6.92%)
+**Closed trades:** 32, wins 32 (100%)
+**Open now:** 4
 
 | Pair | Opened | Closed | Profit | Reason |
 |---|---|---|---|---|
@@ -19,5 +19,5 @@
 | WIN/USDT | 2026-12-09 02:48 | 2026-12-09 05:01 | +0.97 | exit_profit_long_scalp_t_0_1_m ( 163 ) |
 | FF/USDT | 2026-12-09 15:55 | open | +0.00 |  |
 | APE/USDT | 2026-12-11 07:10 | 2026-12-11 11:39 | +0.81 | exit_profit_long_tc_t_0_1_m ( 145 ) |
-| SENT/USDT | 2026-12-12 08:42 | open | +0.00 |  |
+| SENT/USDT | 2026-12-12 08:42 | 2026-12-12 18:38 | +0.68 | exit_profit_long_rebuy_t_1_1_m ( 64 ) |
 | MARSCOIN/USDT | 2026-12-12 09:10 | open | +0.00 |  |
