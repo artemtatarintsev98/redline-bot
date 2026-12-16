@@ -37,7 +37,7 @@ jobs:
               -v /tmp/nfi:/freqtrade/nfi:ro -v /tmp/blacklist.json:/freqtrade/blacklist.json:ro freqtradeorg/freqtrade:stable trade --config /freqtrade/config.json \
               --db-url sqlite:////freqtrade/user_data/trades.sqlite --logfile /freqtrade/user_data/bot.log
           done
-          git config user.name redline-bot; git config user.email bot@users.noreply.github.com
+          git config user.name redline-bot; git config user.email bot@users.noreply.github.com; git config core.fileMode false
           git rm -q -r --cached --ignore-unmatch ft/nfi/user_data ft/nfi10k/user_data ft/nfisl/user_data ft/nfisl10k/user_data ft/user_data || true
           save() {
             sudo chmod -R 777 ft || true
@@ -49,7 +49,7 @@ jobs:
               git add -f ft/$b/state/trades.sqlite ft/$b/out_report.md ft/$b/out_trades.csv ft/$b/last_log.txt 2>/dev/null || true
             done
             git commit -qm "freqtrade state $(date -u +%FT%H:%M)" || true
-            git pull -q --rebase -X ours || { git rebase --abort; git pull -q --no-rebase -X ours || true; }
+            git pull -q --rebase --autostash -X ours || { git rebase --abort || true; git pull -q --no-rebase --autostash -X ours || true; }
             git push -q || true
           }
           sleep 300; save
