@@ -1,12 +1,11 @@
-# nfisl (demo) — 2026-12-16 15:31 UTC
+# nfisl (demo) — 2026-12-16 15:36 UTC
 
 **Balance:** 1069.61 USDT (start 1000, +69.61, +6.96%)
 **Closed trades:** 33, wins 33 (100%)
-**Open now:** 4
+**Open now:** 5
 
 | Pair | Opened | Closed | Profit | Reason |
 |---|---|---|---|---|
-| ONDO/USDT | 2026-12-04 22:50 | 2026-12-04 23:01 | +1.35 | exit_long_normal_u_1 ( 2 4 141 ) |
 | ICP/USDT | 2026-12-04 22:50 | 2026-12-04 22:51 | +1.62 | exit_long_tc_u_1 ( 144 ) |
 | INJ/USDT | 2026-12-04 22:50 | 2026-12-04 22:50 | +0.27 | exit_long_normal_u_0 ( 4 143 ) |
 | SUI/USDT | 2026-12-04 22:55 | 2026-12-05 10:29 | +2.08 | exit_profit_long_tc_t_1_1_m ( 143 ) |
@@ -21,3 +20,4 @@
 | SENT/USDT | 2026-12-12 08:42 | 2026-12-12 18:38 | +0.68 | exit_profit_long_rebuy_t_1_1_m ( 64 ) |
 | MARSCOIN/USDT | 2026-12-12 09:10 | 2026-12-13 05:44 | +0.38 | exit_profit_long_scalp_t_0_1_m ( 161 ) |
 | ZEC/USDT | 2026-12-14 22:38 | open | +0.00 |  |
+| LUMIA/USDT | 2026-12-16 15:32 | open | +0.00 |  |
