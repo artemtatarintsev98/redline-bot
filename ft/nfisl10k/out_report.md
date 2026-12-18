@@ -1,8 +1,10 @@
-# nfisl10k (demo) — 2026-12-18 18:56 UTC
+# nfisl10k (demo) — 2026-12-18 19:16 UTC
 
-**Balance:** 10000.00 USDT (start 10000, +0.00, +0.00%)
-**Closed trades:** 0, wins 0
+**Balance:** 10023.91 USDT (start 10000, +23.91, +0.24%)
+**Closed trades:** 2, wins 2 (100%)
 **Open now:** 0
 
 | Pair | Opened | Closed | Profit | Reason |
 |---|---|---|---|---|
+| GALA/USDT | 2026-12-18 19:12 | 2026-12-18 19:12 | +10.25 | exit_long_tc_u_1 ( 143 ) |
+| GALA/USDT | 2026-12-18 19:15 | 2026-12-18 19:15 | +13.66 | exit_long_tc_u_1 ( 143 ) |
