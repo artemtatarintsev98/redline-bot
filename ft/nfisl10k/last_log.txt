@@ -1,50 +1,4 @@
-trade.configuration.configuration - WARNING - `force_entry_enable` RPC message enabled.
-2026-12-19 11:30:05,853 - freqtrade.configuration.configuration - INFO - Dry run is enabled
-2026-12-19 11:30:05,853 - freqtrade.configuration.configuration - INFO - Using DB: "sqlite:////freqtrade/user_data/trades.sqlite"
-2026-12-19 11:30:05,853 - freqtrade.configuration.configuration - INFO - Using max_open_trades: 8 ...
-2026-12-19 11:30:05,863 - freqtrade.configuration.configuration - INFO - Using user-data directory: /freqtrade/user_data ...
-2026-12-19 11:30:05,863 - freqtrade.configuration.directory_operations - INFO - Created data directory: None
-2026-12-19 11:30:05,864 - freqtrade.configuration.configuration - INFO - Using data directory: /freqtrade/user_data/data/binance ...
-2026-12-19 11:30:05,864 - freqtrade.exchange.check_exchange - INFO - Checking exchange...
-2026-12-19 11:30:05,877 - freqtrade.exchange.check_exchange - INFO - Exchange "binance" is officially supported by the Freqtrade development team.
-2026-12-19 11:30:05,878 - freqtrade.configuration.configuration - INFO - Using pairlist from configuration.
-2026-12-19 11:30:05,878 - freqtrade.exchange.exchange - INFO - Instance is running with dry_run enabled
-2026-12-19 11:30:05,879 - freqtrade.exchange.exchange - INFO - Using CCXT 4.5.94
-2026-12-19 11:30:05,879 - freqtrade.exchange.exchange - INFO - Applying additional ccxt config: {'enableRateLimit': True, 'rateLimit': 60, 'options': {'brokerId': None, 'partner': {'spot': {'id': None, 'key': None}, 'future': {'id': None, 'key': None}}, 'fetchMarkets': {'types': ['spot']}}, 'urls': {'api': {'public': 'https://data-api.binance.vision/api/v3'}}}
-2026-12-19 11:30:05,882 - freqtrade.exchange.exchange - INFO - Applying additional ccxt config: {'enableRateLimit': True, 'rateLimit': 60, 'options': {'brokerId': None, 'partner': {'spot': {'id': None, 'key': None}, 'future': {'id': None, 'key': None}}, 'fetchMarkets': {'types': ['spot']}}, 'urls': {'api': {'public': 'https://data-api.binance.vision/api/v3'}}}
-2026-12-19 11:30:05,885 - freqtrade.exchange.exchange - INFO - Using Exchange "Binance"
-2026-12-19 11:30:08,911 - freqtrade.exchange.exchange - INFO - Time offset to Binance is -322ms.
-2026-12-19 11:30:08,912 - freqtrade.resolvers.exchange_resolver - INFO - Using resolved exchange class 'Binance' ...
-2026-12-19 11:30:09,367 - freqtrade.resolvers.iresolver - INFO - Using resolved strategy NostalgiaForInfinityX8 from '/freqtrade/user_data/strategies/NostalgiaForInfinityX8.py'...
-2026-12-19 11:30:09,368 - freqtrade.strategy.hyper - INFO - Found no parameter file.
-2026-12-19 11:30:09,369 - NostalgiaForInfinityX8 - INFO - Parameter stop_threshold_doom_spot changed from "0.2" to "0.08".
-2026-12-19 11:30:09,369 - NostalgiaForInfinityX8 - INFO - Parameter stop_threshold_rapid_spot changed from "0.2" to "0.08".
-2026-12-19 11:30:09,370 - NostalgiaForInfinityX8 - INFO - Parameter stop_threshold_scalp_spot changed from "0.2" to "0.08".
-2026-12-19 11:30:09,370 - NostalgiaForInfinityX8 - INFO - Parameter stops_enable changed from "True" to "True".
-2026-12-19 11:30:09,370 - NostalgiaForInfinityX8 - INFO - Parameter bad_trade_controller_stale_exit_enable changed from "False" to "True".
-2026-12-19 11:30:09,370 - NostalgiaForInfinityX8 - INFO - Parameter bad_trade_controller_stale_min_age_days changed from "100.0" to "14.0".
-2026-12-19 11:30:09,371 - NostalgiaForInfinityX8 - INFO - Parameter bad_trade_controller_stale_min_adverse_move_pct changed from "10.0" to "0.0".
-2026-12-19 11:30:09,371 - freqtrade.resolvers.strategy_resolver - INFO - Override strategy 'timeframe' with value from the configuration: 5m.
-2026-12-19 11:30:09,371 - freqtrade.resolvers.strategy_resolver - INFO - Override strategy 'stoploss' with value from the configuration: -0.08.
-2026-12-19 11:30:09,372 - freqtrade.resolvers.strategy_resolver - INFO - Override strategy 'order_types' with value from the configuration: {'entry': 'limit', 'exit': 'limit', 'emergency_exit': 'limit', 'force_entry': 'limit', 'force_exit': 'limit', 'stoploss': 'limit', 'stoploss_on_exchange': False, 'stoploss_on_exchange_interval': 60, 'stoploss_on_exchange_limit_ratio': 0.99}.
-2026-12-19 11:30:09,372 - freqtrade.resolvers.strategy_resolver - INFO - Override strategy 'stake_currency' with value from the configuration: USDT.
-2026-12-19 11:30:09,372 - freqtrade.resolvers.strategy_resolver - INFO - Override strategy 'stake_amount' with value from the configuration: unlimited.
-2026-12-19 11:30:09,372 - freqtrade.resolvers.strategy_resolver - INFO - Override strategy 'unfilledtimeout' with value from the configuration: {'entry': 3, 'exit': 2, 'exit_timeout_count': 0, 'unit': 'minutes'}.
-2026-12-19 11:30:09,373 - freqtrade.resolvers.strategy_resolver - INFO - Override strategy 'position_adjustment_enable' with value from the configuration: False.
-2026-12-19 11:30:09,373 - freqtrade.resolvers.strategy_resolver - INFO - Override strategy 'max_open_trades' with value from the configuration: 8.
-2026-12-19 11:30:09,373 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using minimal_roi: {}
-2026-12-19 11:30:09,373 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using timeframe: 5m
-2026-12-19 11:30:09,374 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using stoploss: -0.08
-2026-12-19 11:30:09,374 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using trailing_stop: False
-2026-12-19 11:30:09,374 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using trailing_stop_positive: 0.01
-2026-12-19 11:30:09,374 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using trailing_stop_positive_offset: 0.03
-2026-12-19 11:30:09,375 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using trailing_only_offset_is_reached: True
-2026-12-19 11:30:09,375 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using use_custom_stoploss: False
-2026-12-19 11:30:09,375 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using process_only_new_candles: True
-2026-12-19 11:30:09,375 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using order_types: {'entry': 'limit', 'exit': 'limit', 'emergency_exit': 'limit', 'force_entry': 'limit', 'force_exit': 'limit', 'stoploss': 'limit', 'stoploss_on_exchange': False, 'stoploss_on_exchange_interval': 60, 'stoploss_on_exchange_limit_ratio': 0.99}
-2026-12-19 11:30:09,376 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using order_time_in_force: {'entry': 'GTC', 'exit': 'GTC'}
-2026-12-19 11:30:09,376 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using stake_currency: USDT
-2026-12-19 11:30:09,376 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using stake_amount: unlimited
+trade.resolvers.strategy_resolver - INFO - Strategy using stake_amount: unlimited
 2026-12-19 11:30:09,376 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using startup_candle_count: 800
 2026-12-19 11:30:09,377 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using unfilledtimeout: {'entry': 3, 'exit': 2, 'exit_timeout_count': 0, 'unit': 'minutes'}
 2026-12-19 11:30:09,377 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using use_exit_signal: True
@@ -1164,3 +1118,43 @@ trade.configuration.configuration - WARNING - `force_entry_enable` RPC message e
 2026-12-19 14:52:55,826 - freqtrade.worker - INFO - Bot heartbeat. PID=1, version='2026.11, strategy_version: v18.1.82', state='RUNNING'
 2026-12-19 14:53:55,829 - freqtrade.worker - INFO - Bot heartbeat. PID=1, version='2026.11, strategy_version: v18.1.82', state='RUNNING'
 2026-12-19 14:54:55,831 - freqtrade.worker - INFO - Bot heartbeat. PID=1, version='2026.11, strategy_version: v18.1.82', state='RUNNING'
+2026-12-19 14:56:00,793 - freqtrade.worker - INFO - Bot heartbeat. PID=1, version='2026.11, strategy_version: v18.1.82', state='RUNNING'
+2026-12-19 14:57:00,796 - freqtrade.worker - INFO - Bot heartbeat. PID=1, version='2026.11, strategy_version: v18.1.82', state='RUNNING'
+2026-12-19 14:58:00,798 - freqtrade.worker - INFO - Bot heartbeat. PID=1, version='2026.11, strategy_version: v18.1.82', state='RUNNING'
+2026-12-19 14:59:00,801 - freqtrade.worker - INFO - Bot heartbeat. PID=1, version='2026.11, strategy_version: v18.1.82', state='RUNNING'
+2026-12-19 15:00:01,000 - freqtrade.worker - INFO - Bot heartbeat. PID=1, version='2026.11, strategy_version: v18.1.82', state='RUNNING'
+2026-12-19 15:00:05,943 - freqtrade.exchange.common - WARNING - _async_get_candle_history() returned exception: "Could not fetch historical candle (OHLCV) data for AT/USDT, 5m, spot due to OperationFailed. Message: binance {"code":-1001,"msg":"Internal error; unable to process your request. Please try again."}". Retrying still for 4 times.
+2026-12-19 15:00:48,540 - AgeFilter - INFO - Removed ANTB/USDT from whitelist, because age 30 is less than 60 days
+2026-12-19 15:00:48,541 - AgeFilter - INFO - Removed MON/USDT from whitelist, because age 17 is less than 60 days
+2026-12-19 15:00:48,541 - AgeFilter - INFO - Removed PREDICT/USDT from whitelist, because age 8 is less than 60 days
+2026-12-19 15:00:48,542 - AgeFilter - INFO - Validated 147 pairs.
+2026-12-19 15:00:48,542 - PriceFilter - INFO - Removed SHIB/USDT from whitelist, because 1 unit is 0.303%
+2026-12-19 15:00:48,543 - PriceFilter - INFO - Removed NOT/USDT from whitelist, because 1 unit is 0.336%
+2026-12-19 15:00:48,543 - PriceFilter - INFO - Removed BONK/USDT from whitelist, because 1 unit is 0.488%
+2026-12-19 15:00:48,543 - PriceFilter - INFO - Removed BNCB/USDT from whitelist, because 1 unit is 0.377%
+2026-12-19 15:00:48,544 - PriceFilter - INFO - Removed IOTA/USDT from whitelist, because 1 unit is 0.392%
+2026-12-19 15:00:48,544 - PriceFilter - INFO - Removed BTTC/USDT from whitelist, because 1 unit is 2.632%
+2026-12-19 15:00:48,544 - PriceFilter - INFO - Removed HEMI/USDT from whitelist, because 1 unit is 0.459%
+2026-12-19 15:00:48,544 - PriceFilter - INFO - Removed PARTI/USDT from whitelist, because 1 unit is 0.329%
+2026-12-19 15:00:48,545 - PriceFilter - INFO - Removed ENS/USDT from whitelist, because 1 unit is 0.325%
+2026-12-19 15:00:48,545 - SpreadFilter - INFO - Removed DCR/USDT from whitelist, because spread 0.519% > 0.500%
+2026-12-19 15:00:48,766 - rangestabilityfilter - INFO - Removed MMT/USDT from whitelist, because rate of change over 3 x 1d candles is 0.959, which is above the threshold of 0.95.
+2026-12-19 15:00:48,767 - rangestabilityfilter - INFO - Removed TRX/USDT from whitelist, because rate of change over 3 x 1d candles is 0.024, which is below the threshold of 0.03.
+2026-12-19 15:00:48,767 - rangestabilityfilter - INFO - Removed RWUSD/USDT from whitelist, because rate of change over 3 x 1d candles is 0.001, which is below the threshold of 0.03.
+2026-12-19 15:00:48,769 - rangestabilityfilter - INFO - Removed FRAX/USDT from whitelist, because rate of change over 3 x 1d candles is 1.364, which is above the threshold of 0.95.
+2026-12-19 15:00:48,896 - freqtrade.plugins.pairlistmanager - INFO - Whitelist with 100 pairs: ['BTC/USDT', 'ETH/USDT', 'SOL/USDT', 'XRP/USDT', 'ZEC/USDT', 'PEPE/USDT', 'HYPE/USDT', 'NEAR/USDT', 'DOGE/USDT', 'UNI/USDT', 'WLD/USDT', 'ENA/USDT', 'STRK/USDT', 'SUI/USDT', 'ADA/USDT', 'LTC/USDT', 'TAO/USDT', 'FF/USDT', 'LINK/USDT', 'FET/USDT', 'AAVE/USDT', 'VIRTUAL/USDT', 'ONDO/USDT', 'GALA/USDT', 'AVAX/USDT', 'PUMP/USDT', 'FIL/USDT', 'XLM/USDT', 'HBAR/USDT', 'XPL/USDT', 'BCH/USDT', 'MARSCOIN/USDT', 'ALLO/USDT', 'GRAM/USDT', 'ALGO/USDT', 'INJ/USDT', 'ARB/USDT', 'ASTER/USDT', 'ZRO/USDT', 'MORPHO/USDT', 'SKY/USDT', 'PROM/USDT', 'QNT/USDT', 'POL/USDT', 'AERO/USDT', 'WOO/USDT', 'ICP/USDT', 'WBETH/USDT', 'APT/USDT', 'OP/USDT', 'RENDER/USDT', 'EIGEN/USDT', 'GENIUS/USDT', 'WBTC/USDT', 'FLOKI/USDT', 'BARD/USDT', 'EGLD/USDT', 'IQ/USDT', 'LDO/USDT', 'DOT/USDT', 'DASH/USDT', 'TIA/USDT', 'RE/USDT', 'AR/USDT', 'AT/USDT', 'KITE/USDT', 'PENGU/USDT', 'PLUME/USDT', 'SHELL/USDT', 'ETC/USDT', 'SENT/USDT', 'PYTH/USDT', 'CFX/USDT', 'ZAMA/USDT', 'PENDLE/USDT', 'VET/USDT', 'CKB/USDT', 'RAY/USDT', 'ATOM/USDT', 'SEI/USDT', 'IO/USDT', 'JUP/USDT', 'MEGA/USDT', 'BEAMX/USDT', 'ETHFI/USDT', 'APE/USDT', 'CAKE/USDT', 'BIO/USDT', 'WIF/USDT', 'W/USDT', 'MET/USDT', 'CELO/USDT', 'COMP/USDT', 'BOME/USDT', 'CRV/USDT', 'JST/USDT', 'QNTB/USDT', 'LINEA/USDT', 'JTO/USDT', 'MIRA/USDT']
+2026-12-19 15:01:01,173 - freqtrade.worker - INFO - Bot heartbeat. PID=1, version='2026.11, strategy_version: v18.1.82', state='RUNNING'
+2026-12-19 15:02:01,176 - freqtrade.worker - INFO - Bot heartbeat. PID=1, version='2026.11, strategy_version: v18.1.82', state='RUNNING'
+2026-12-19 15:03:01,178 - freqtrade.worker - INFO - Bot heartbeat. PID=1, version='2026.11, strategy_version: v18.1.82', state='RUNNING'
+2026-12-19 15:04:01,181 - freqtrade.worker - INFO - Bot heartbeat. PID=1, version='2026.11, strategy_version: v18.1.82', state='RUNNING'
+2026-12-19 15:05:10,865 - freqtrade.worker - INFO - Bot heartbeat. PID=1, version='2026.11, strategy_version: v18.1.82', state='RUNNING'
+2026-12-19 15:06:10,868 - freqtrade.worker - INFO - Bot heartbeat. PID=1, version='2026.11, strategy_version: v18.1.82', state='RUNNING'
+2026-12-19 15:07:10,870 - freqtrade.worker - INFO - Bot heartbeat. PID=1, version='2026.11, strategy_version: v18.1.82', state='RUNNING'
+2026-12-19 15:08:10,873 - freqtrade.worker - INFO - Bot heartbeat. PID=1, version='2026.11, strategy_version: v18.1.82', state='RUNNING'
+2026-12-19 15:09:10,875 - freqtrade.worker - INFO - Bot heartbeat. PID=1, version='2026.11, strategy_version: v18.1.82', state='RUNNING'
+2026-12-19 15:10:10,985 - freqtrade.worker - INFO - Bot heartbeat. PID=1, version='2026.11, strategy_version: v18.1.82', state='RUNNING'
+2026-12-19 15:11:10,988 - freqtrade.worker - INFO - Bot heartbeat. PID=1, version='2026.11, strategy_version: v18.1.82', state='RUNNING'
+2026-12-19 15:12:10,990 - freqtrade.worker - INFO - Bot heartbeat. PID=1, version='2026.11, strategy_version: v18.1.82', state='RUNNING'
+2026-12-19 15:13:10,993 - freqtrade.worker - INFO - Bot heartbeat. PID=1, version='2026.11, strategy_version: v18.1.82', state='RUNNING'
+2026-12-19 15:14:10,996 - freqtrade.worker - INFO - Bot heartbeat. PID=1, version='2026.11, strategy_version: v18.1.82', state='RUNNING'
+2026-12-19 15:15:14,881 - freqtrade.worker - INFO - Bot heartbeat. PID=1, version='2026.11, strategy_version: v18.1.82', state='RUNNING'
