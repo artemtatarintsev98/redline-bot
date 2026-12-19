@@ -1,399 +1,4 @@
-2026-12-19 23:02:10,756 - freqtrade.loggers - INFO - Enabling colorized output.
-2026-12-19 23:02:10,757 - freqtrade.loggers - INFO - Logfile configured
-2026-12-19 23:02:10,757 - freqtrade.loggers - INFO - Verbosity set to 0
-2026-12-19 23:02:10,757 - freqtrade.configuration.configuration - INFO - Runmode set to dry_run.
-2026-12-19 23:02:10,758 - freqtrade.configuration.configuration - INFO - Parameter --db-url detected ...
-2026-12-19 23:02:10,758 - freqtrade.configuration.configuration - WARNING - `force_entry_enable` RPC message enabled.
-2026-12-19 23:02:10,758 - freqtrade.configuration.configuration - INFO - Dry run is enabled
-2026-12-19 23:02:10,758 - freqtrade.configuration.configuration - INFO - Using DB: "sqlite:////freqtrade/user_data/trades.sqlite"
-2026-12-19 23:02:10,759 - freqtrade.configuration.configuration - INFO - Using max_open_trades: 6 ...
-2026-12-19 23:02:10,770 - freqtrade.configuration.configuration - INFO - Using user-data directory: /freqtrade/user_data ...
-2026-12-19 23:02:10,771 - freqtrade.configuration.directory_operations - INFO - Created data directory: None
-2026-12-19 23:02:10,771 - freqtrade.configuration.configuration - INFO - Using data directory: /freqtrade/user_data/data/binance ...
-2026-12-19 23:02:10,772 - freqtrade.exchange.check_exchange - INFO - Checking exchange...
-2026-12-19 23:02:10,787 - freqtrade.exchange.check_exchange - INFO - Exchange "binance" is officially supported by the Freqtrade development team.
-2026-12-19 23:02:10,788 - freqtrade.configuration.configuration - INFO - Using pairlist from configuration.
-2026-12-19 23:02:10,789 - freqtrade.exchange.exchange - INFO - Instance is running with dry_run enabled
-2026-12-19 23:02:10,789 - freqtrade.exchange.exchange - INFO - Using CCXT 4.5.94
-2026-12-19 23:02:10,789 - freqtrade.exchange.exchange - INFO - Applying additional ccxt config: {'enableRateLimit': True, 'rateLimit': 60, 'options': {'brokerId': None, 'partner': {'spot': {'id': None, 'key': None}, 'future': {'id': None, 'key': None}}, 'fetchMarkets': {'types': ['spot']}}, 'urls': {'api': {'public': 'https://data-api.binance.vision/api/v3'}}}
-2026-12-19 23:02:10,793 - freqtrade.exchange.exchange - INFO - Applying additional ccxt config: {'enableRateLimit': True, 'rateLimit': 60, 'options': {'brokerId': None, 'partner': {'spot': {'id': None, 'key': None}, 'future': {'id': None, 'key': None}}, 'fetchMarkets': {'types': ['spot']}}, 'urls': {'api': {'public': 'https://data-api.binance.vision/api/v3'}}}
-2026-12-19 23:02:10,796 - freqtrade.exchange.exchange - INFO - Using Exchange "Binance"
-2026-12-19 23:02:13,095 - freqtrade.exchange.exchange - INFO - Time offset to Binance is -221ms.
-2026-12-19 23:02:13,096 - freqtrade.resolvers.exchange_resolver - INFO - Using resolved exchange class 'Binance' ...
-2026-12-19 23:02:13,555 - freqtrade.resolvers.iresolver - INFO - Using resolved strategy NostalgiaForInfinityX8 from '/freqtrade/user_data/strategies/NostalgiaForInfinityX8.py'...
-2026-12-19 23:02:13,556 - freqtrade.strategy.hyper - INFO - Found no parameter file.
-2026-12-19 23:02:13,557 - NostalgiaForInfinityX8 - INFO - Parameter stop_threshold_doom_spot changed from "0.2" to "0.08".
-2026-12-19 23:02:13,557 - NostalgiaForInfinityX8 - INFO - Parameter stop_threshold_rapid_spot changed from "0.2" to "0.08".
-2026-12-19 23:02:13,558 - NostalgiaForInfinityX8 - INFO - Parameter stop_threshold_scalp_spot changed from "0.2" to "0.08".
-2026-12-19 23:02:13,558 - NostalgiaForInfinityX8 - INFO - Parameter stops_enable changed from "True" to "True".
-2026-12-19 23:02:13,558 - NostalgiaForInfinityX8 - INFO - Parameter bad_trade_controller_stale_exit_enable changed from "False" to "True".
-2026-12-19 23:02:13,558 - NostalgiaForInfinityX8 - INFO - Parameter bad_trade_controller_stale_min_age_days changed from "100.0" to "14.0".
-2026-12-19 23:02:13,559 - NostalgiaForInfinityX8 - INFO - Parameter bad_trade_controller_stale_min_adverse_move_pct changed from "10.0" to "0.0".
-2026-12-19 23:02:13,559 - freqtrade.resolvers.strategy_resolver - INFO - Override strategy 'timeframe' with value from the configuration: 5m.
-2026-12-19 23:02:13,560 - freqtrade.resolvers.strategy_resolver - INFO - Override strategy 'stoploss' with value from the configuration: -0.08.
-2026-12-19 23:02:13,560 - freqtrade.resolvers.strategy_resolver - INFO - Override strategy 'order_types' with value from the configuration: {'entry': 'limit', 'exit': 'limit', 'emergency_exit': 'limit', 'force_entry': 'limit', 'force_exit': 'limit', 'stoploss': 'limit', 'stoploss_on_exchange': False, 'stoploss_on_exchange_interval': 60, 'stoploss_on_exchange_limit_ratio': 0.99}.
-2026-12-19 23:02:13,560 - freqtrade.resolvers.strategy_resolver - INFO - Override strategy 'stake_currency' with value from the configuration: USDT.
-2026-12-19 23:02:13,560 - freqtrade.resolvers.strategy_resolver - INFO - Override strategy 'stake_amount' with value from the configuration: unlimited.
-2026-12-19 23:02:13,561 - freqtrade.resolvers.strategy_resolver - INFO - Override strategy 'unfilledtimeout' with value from the configuration: {'entry': 3, 'exit': 2, 'exit_timeout_count': 0, 'unit': 'minutes'}.
-2026-12-19 23:02:13,561 - freqtrade.resolvers.strategy_resolver - INFO - Override strategy 'position_adjustment_enable' with value from the configuration: False.
-2026-12-19 23:02:13,561 - freqtrade.resolvers.strategy_resolver - INFO - Override strategy 'max_open_trades' with value from the configuration: 6.
-2026-12-19 23:02:13,561 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using minimal_roi: {}
-2026-12-19 23:02:13,562 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using timeframe: 5m
-2026-12-19 23:02:13,562 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using stoploss: -0.08
-2026-12-19 23:02:13,562 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using trailing_stop: False
-2026-12-19 23:02:13,562 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using trailing_stop_positive: 0.01
-2026-12-19 23:02:13,563 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using trailing_stop_positive_offset: 0.03
-2026-12-19 23:02:13,563 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using trailing_only_offset_is_reached: True
-2026-12-19 23:02:13,563 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using use_custom_stoploss: False
-2026-12-19 23:02:13,563 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using process_only_new_candles: True
-2026-12-19 23:02:13,564 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using order_types: {'entry': 'limit', 'exit': 'limit', 'emergency_exit': 'limit', 'force_entry': 'limit', 'force_exit': 'limit', 'stoploss': 'limit', 'stoploss_on_exchange': False, 'stoploss_on_exchange_interval': 60, 'stoploss_on_exchange_limit_ratio': 0.99}
-2026-12-19 23:02:13,564 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using order_time_in_force: {'entry': 'GTC', 'exit': 'GTC'}
-2026-12-19 23:02:13,564 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using stake_currency: USDT
-2026-12-19 23:02:13,564 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using stake_amount: unlimited
-2026-12-19 23:02:13,565 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using startup_candle_count: 800
-2026-12-19 23:02:13,565 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using unfilledtimeout: {'entry': 3, 'exit': 2, 'exit_timeout_count': 0, 'unit': 'minutes'}
-2026-12-19 23:02:13,565 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using use_exit_signal: True
-2026-12-19 23:02:13,565 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using exit_profit_only: False
-2026-12-19 23:02:13,566 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using ignore_roi_if_entry_signal: True
-2026-12-19 23:02:13,566 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using exit_profit_offset: 0.0
-2026-12-19 23:02:13,566 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using disable_dataframe_checks: False
-2026-12-19 23:02:13,566 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using ignore_buying_expired_candle_after: 0
-2026-12-19 23:02:13,566 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using position_adjustment_enable: False
-2026-12-19 23:02:13,567 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using max_entry_position_adjustment: -1
-2026-12-19 23:02:13,567 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using max_open_trades: 6
-2026-12-19 23:02:13,567 - freqtrade.configuration.config_validation - INFO - Validating configuration ...
-2026-12-19 23:02:13,595 - freqtrade.wallets - INFO - Wallets synced.
-2026-12-19 23:02:13,598 - freqtrade.resolvers.iresolver - INFO - Using resolved pairlist VolumePairList from '/freqtrade/freqtrade/plugins/pairlist/VolumePairList.py'...
-2026-12-19 23:02:13,600 - freqtrade.resolvers.iresolver - INFO - Using resolved pairlist AgeFilter from '/freqtrade/freqtrade/plugins/pairlist/AgeFilter.py'...
-2026-12-19 23:02:13,602 - freqtrade.resolvers.iresolver - INFO - Using resolved pairlist PriceFilter from '/freqtrade/freqtrade/plugins/pairlist/PriceFilter.py'...
-2026-12-19 23:02:13,604 - freqtrade.resolvers.iresolver - INFO - Using resolved pairlist SpreadFilter from '/freqtrade/freqtrade/plugins/pairlist/SpreadFilter.py'...
-2026-12-19 23:02:13,607 - freqtrade.resolvers.iresolver - INFO - Using resolved pairlist RangeStabilityFilter from '/freqtrade/freqtrade/plugins/pairlist/rangestabilityfilter.py'...
-2026-12-19 23:02:13,610 - freqtrade.resolvers.iresolver - INFO - Using resolved pairlist VolumePairList from '/freqtrade/freqtrade/plugins/pairlist/VolumePairList.py'...
-2026-12-19 23:02:13,610 - freqtrade.freqtradebot - INFO - Starting initial pairlist refresh
-2026-12-19 23:02:14,487 - VolumePairList - INFO - Pair BNB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,488 - VolumePairList - INFO - Pair TUSD/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,488 - VolumePairList - INFO - Pair USDC/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,488 - VolumePairList - INFO - Pair ZIL/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,489 - VolumePairList - INFO - Pair ONE/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,489 - VolumePairList - INFO - Pair CVC/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,489 - VolumePairList - INFO - Pair CHZ/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,490 - VolumePairList - INFO - Pair STX/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,490 - VolumePairList - INFO - Pair KAVA/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,490 - VolumePairList - INFO - Pair FTT/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,491 - VolumePairList - INFO - Pair EUR/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,491 - VolumePairList - INFO - Pair LSK/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,491 - VolumePairList - INFO - Pair MBL/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,492 - VolumePairList - INFO - Pair NMR/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,492 - VolumePairList - INFO - Pair LUNA/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,492 - VolumePairList - INFO - Pair PAXG/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,493 - VolumePairList - INFO - Pair BEL/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,493 - VolumePairList - INFO - Pair JUV/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,494 - VolumePairList - INFO - Pair PSG/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,494 - VolumePairList - INFO - Pair ATM/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,494 - VolumePairList - INFO - Pair ASR/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,494 - VolumePairList - INFO - Pair RIF/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,495 - VolumePairList - INFO - Pair DODO/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,495 - VolumePairList - INFO - Pair ACM/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,495 - VolumePairList - INFO - Pair ALICE/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,496 - VolumePairList - INFO - Pair TLM/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,496 - VolumePairList - INFO - Pair BAR/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,496 - VolumePairList - INFO - Pair DEXE/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,497 - VolumePairList - INFO - Pair FLOW/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,497 - VolumePairList - INFO - Pair YGG/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,497 - VolumePairList - INFO - Pair AGLD/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,498 - VolumePairList - INFO - Pair RARE/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,498 - VolumePairList - INFO - Pair MOVR/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,498 - VolumePairList - INFO - Pair CITY/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,499 - VolumePairList - INFO - Pair BICO/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,499 - VolumePairList - INFO - Pair ACH/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,499 - VolumePairList - INFO - Pair GLMR/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,500 - VolumePairList - INFO - Pair XNO/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,500 - VolumePairList - INFO - Pair ALPINE/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,500 - VolumePairList - INFO - Pair MAGIC/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,501 - VolumePairList - INFO - Pair GNS/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,501 - VolumePairList - INFO - Pair SYN/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,501 - VolumePairList - INFO - Pair USTC/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,502 - VolumePairList - INFO - Pair QKC/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,502 - VolumePairList - INFO - Pair MAV/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,502 - VolumePairList - INFO - Pair FDUSD/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,503 - VolumePairList - INFO - Pair ARK/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,503 - VolumePairList - INFO - Pair MEME/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,503 - VolumePairList - INFO - Pair BLUR/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,503 - VolumePairList - INFO - Pair 1000SATS/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,504 - VolumePairList - INFO - Pair ACE/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,504 - VolumePairList - INFO - Pair XAI/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,504 - VolumePairList - INFO - Pair DYM/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,505 - VolumePairList - INFO - Pair PIXEL/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,505 - VolumePairList - INFO - Pair PORTAL/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,505 - VolumePairList - INFO - Pair TNSR/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,506 - VolumePairList - INFO - Pair SAGA/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,506 - VolumePairList - INFO - Pair BB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,506 - VolumePairList - INFO - Pair LISTA/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,507 - VolumePairList - INFO - Pair EURI/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,507 - VolumePairList - INFO - Pair NEIRO/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,507 - VolumePairList - INFO - Pair HMSTR/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,508 - VolumePairList - INFO - Pair ACT/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,508 - VolumePairList - INFO - Pair THE/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,508 - VolumePairList - INFO - Pair AIXBT/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,509 - VolumePairList - INFO - Pair COOKIE/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,509 - VolumePairList - INFO - Pair S/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,509 - VolumePairList - INFO - Pair TRUMP/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,509 - VolumePairList - INFO - Pair ANIME/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,510 - VolumePairList - INFO - Pair TST/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,510 - VolumePairList - INFO - Pair LAYER/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,510 - VolumePairList - INFO - Pair HEI/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,511 - VolumePairList - INFO - Pair GPS/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,511 - VolumePairList - INFO - Pair XUSD/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,511 - VolumePairList - INFO - Pair NIL/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,512 - VolumePairList - INFO - Pair MUBARAK/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,512 - VolumePairList - INFO - Pair TUT/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,512 - VolumePairList - INFO - Pair BROCCOLI714/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,512 - VolumePairList - INFO - Pair BANANAS31/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,513 - VolumePairList - INFO - Pair GUN/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,513 - VolumePairList - INFO - Pair WCT/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,513 - VolumePairList - INFO - Pair INIT/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,514 - VolumePairList - INFO - Pair SYRUP/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,514 - VolumePairList - INFO - Pair NXPC/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,514 - VolumePairList - INFO - Pair USD1/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,515 - VolumePairList - INFO - Pair SOPH/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,515 - VolumePairList - INFO - Pair RESOLV/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,515 - VolumePairList - INFO - Pair SAHARA/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,516 - VolumePairList - INFO - Pair TOWNS/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,516 - VolumePairList - INFO - Pair BFUSD/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,516 - VolumePairList - INFO - Pair DOLO/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,516 - VolumePairList - INFO - Pair MITO/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,517 - VolumePairList - INFO - Pair WLFI/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,517 - VolumePairList - INFO - Pair USDE/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,517 - VolumePairList - INFO - Pair EDEN/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,518 - VolumePairList - INFO - Pair NOM/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,518 - VolumePairList - INFO - Pair ENSO/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,518 - VolumePairList - INFO - Pair YB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,519 - VolumePairList - INFO - Pair F/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,519 - VolumePairList - INFO - Pair BANK/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,519 - VolumePairList - INFO - Pair 币安人生/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,520 - VolumePairList - INFO - Pair ZKP/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,520 - VolumePairList - INFO - Pair U/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,521 - VolumePairList - INFO - Pair RLUSD/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,521 - VolumePairList - INFO - Pair ESP/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,521 - VolumePairList - INFO - Pair OPN/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,522 - VolumePairList - INFO - Pair NIGHT/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,522 - VolumePairList - INFO - Pair CFG/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,522 - VolumePairList - INFO - Pair KAT/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,523 - VolumePairList - INFO - Pair XAUT/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,523 - VolumePairList - INFO - Pair USDS/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,523 - VolumePairList - INFO - Pair AIGENSYN/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,523 - VolumePairList - INFO - Pair OPG/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,524 - VolumePairList - INFO - Pair MUB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,524 - VolumePairList - INFO - Pair CRCLB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,524 - VolumePairList - INFO - Pair NVDAB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,525 - VolumePairList - INFO - Pair SNDKB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,525 - VolumePairList - INFO - Pair TSLAB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,525 - VolumePairList - INFO - Pair SPCXB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,525 - VolumePairList - INFO - Pair AMDB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,526 - VolumePairList - INFO - Pair EWYB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,526 - VolumePairList - INFO - Pair INTCB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,526 - VolumePairList - INFO - Pair MSTRB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,527 - VolumePairList - INFO - Pair LITEB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,527 - VolumePairList - INFO - Pair METAB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,527 - VolumePairList - INFO - Pair MSFTB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,527 - VolumePairList - INFO - Pair PLTRB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,528 - VolumePairList - INFO - Pair QQQB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,528 - VolumePairList - INFO - Pair COINB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,528 - VolumePairList - INFO - Pair DRAMB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,529 - VolumePairList - INFO - Pair GLWB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,529 - VolumePairList - INFO - Pair GOOGLB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,529 - VolumePairList - INFO - Pair NBISB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,529 - VolumePairList - INFO - Pair QCOMB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,530 - VolumePairList - INFO - Pair SOXLB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,530 - VolumePairList - INFO - Pair SPYB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,530 - VolumePairList - INFO - Pair SKHYB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,531 - VolumePairList - INFO - Pair AAOIB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,531 - VolumePairList - INFO - Pair ARMB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,531 - VolumePairList - INFO - Pair AVGOB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,531 - VolumePairList - INFO - Pair BABAB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,532 - VolumePairList - INFO - Pair HOODB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,532 - VolumePairList - INFO - Pair IBMB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,532 - VolumePairList - INFO - Pair MRVLB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,533 - VolumePairList - INFO - Pair TSMB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,533 - VolumePairList - INFO - Pair AXTIB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,533 - VolumePairList - INFO - Pair CRWVB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,533 - VolumePairList - INFO - Pair INTWB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,534 - VolumePairList - INFO - Pair KORUB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,534 - VolumePairList - INFO - Pair MUUB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,534 - VolumePairList - INFO - Pair MVLLB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,535 - VolumePairList - INFO - Pair ORCLB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,535 - VolumePairList - INFO - Pair SNXXB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,535 - VolumePairList - INFO - Pair TQQQB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,535 - VolumePairList - INFO - Pair AAPLB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,536 - VolumePairList - INFO - Pair AMZNB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,536 - VolumePairList - INFO - Pair BEB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,536 - VolumePairList - INFO - Pair DELLB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,537 - VolumePairList - INFO - Pair SMHB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,537 - VolumePairList - INFO - Pair SOXSB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,537 - VolumePairList - INFO - Pair ASMLB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,537 - VolumePairList - INFO - Pair ASTSB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,538 - VolumePairList - INFO - Pair BMNRB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,538 - VolumePairList - INFO - Pair COHRB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,538 - VolumePairList - INFO - Pair CRDOB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,538 - VolumePairList - INFO - Pair IRENB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,539 - VolumePairList - INFO - Pair NFLXB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,539 - VolumePairList - INFO - Pair SMCIB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,539 - VolumePairList - INFO - Pair USARB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,540 - VolumePairList - INFO - Pair ALABB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,540 - VolumePairList - INFO - Pair GMEB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,540 - VolumePairList - INFO - Pair DJTB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,540 - VolumePairList - INFO - Pair MRNAB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,541 - VolumePairList - INFO - Pair SQQQB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,541 - VolumePairList - INFO - Pair STXB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,541 - VolumePairList - INFO - Pair 牛来/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,542 - VolumePairList - INFO - Pair RDDTB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,542 - VolumePairList - INFO - Pair AGPUB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,542 - VolumePairList - INFO - Pair AMCB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,543 - VolumePairList - INFO - Pair LLYB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,543 - VolumePairList - INFO - Pair BBB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,543 - VolumePairList - INFO - Pair UVXYB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,544 - VolumePairList - INFO - Pair TMFB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,544 - VolumePairList - INFO - Pair APPB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,544 - VolumePairList - INFO - Pair SKDDB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,544 - VolumePairList - INFO - Pair SKUUB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,545 - VolumePairList - INFO - Pair EWJB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,545 - VolumePairList - INFO - Pair EWTB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,545 - VolumePairList - INFO - Pair IWMB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:14,546 - VolumePairList - INFO - Pair MELIB/USDT in your blacklist. Removing it from whitelist...
-2026-12-19 23:02:16,850 - AgeFilter - INFO - Removed ANTB/USDT from whitelist, because age 30 is less than 60 days
-2026-12-19 23:02:16,850 - AgeFilter - INFO - Removed MON/USDT from whitelist, because age 17 is less than 60 days
-2026-12-19 23:02:16,851 - AgeFilter - INFO - Validated 58 pairs.
-2026-12-19 23:02:16,852 - PriceFilter - INFO - Removed SHIB/USDT from whitelist, because 1 unit is 0.304%
-2026-12-19 23:02:18,745 - rangestabilityfilter - INFO - Removed MMT/USDT from whitelist, because rate of change over 3 x 1d candles is 0.959, which is above the threshold of 0.95.
-2026-12-19 23:02:18,746 - rangestabilityfilter - INFO - Removed TRX/USDT from whitelist, because rate of change over 3 x 1d candles is 0.024, which is below the threshold of 0.03.
-2026-12-19 23:02:18,748 - rangestabilityfilter - INFO - Removed RWUSD/USDT from whitelist, because rate of change over 3 x 1d candles is 0.001, which is below the threshold of 0.03.
-2026-12-19 23:02:18,749 - rangestabilityfilter - INFO - Removed FRAX/USDT from whitelist, because rate of change over 3 x 1d candles is 1.364, which is above the threshold of 0.95.
-2026-12-19 23:02:18,878 - freqtrade.plugins.pairlistmanager - INFO - Whitelist with 40 pairs: ['BTC/USDT', 'ETH/USDT', 'SOL/USDT', 'XRP/USDT', 'ZEC/USDT', 'ENA/USDT', 'PEPE/USDT', 'HYPE/USDT', 'NEAR/USDT', 'DOGE/USDT', 'WLD/USDT', 'UNI/USDT', 'SUI/USDT', 'STRK/USDT', 'LTC/USDT', 'ADA/USDT', 'TAO/USDT', 'FET/USDT', 'LINK/USDT', 'FF/USDT', 'VIRTUAL/USDT', 'ARB/USDT', 'BCH/USDT', 'AAVE/USDT', 'PUMP/USDT', 'WOO/USDT', 'BARD/USDT', 'XLM/USDT', 'AVAX/USDT', 'HBAR/USDT', 'GRAM/USDT', 'FIL/USDT', 'MARSCOIN/USDT', 'MORPHO/USDT', 'INJ/USDT', 'ONDO/USDT', 'SKY/USDT', 'XPL/USDT', 'ZRO/USDT', 'ALGO/USDT']
-2026-12-19 23:02:18,878 - freqtrade.freqtradebot - INFO - Initial Pairlist refresh took 5.27s
-2026-12-19 23:02:18,880 - freqtrade.plugins.protectionmanager - INFO - No protection Handlers defined.
-2026-12-19 23:02:18,880 - freqtrade.rpc.rpc_manager - INFO - Sending rpc message: {'type': status, 'status': 'running'}
-2026-12-19 23:02:18,880 - freqtrade.worker - INFO - Changing state to: RUNNING
-2026-12-19 23:02:19,031 - freqtrade.rpc.rpc_manager - INFO - Sending rpc message: {'type': warning, 'status': 'Dry run is enabled. All trades are simulated.'}
-2026-12-19 23:02:19,032 - freqtrade.rpc.rpc_manager - INFO - Sending rpc message: {'type': startup, 'status': '*Exchange:* `binance`\n*Stake per trade:* `unlimited USDT`\n*Minimum ROI:* `{}`\n*Stoploss:* `-0.08`\n*Position adjustment:* `Off`\n*Timeframe:* `5m`\n*Strategy:* `NostalgiaForInfinityX8`'}
-2026-12-19 23:02:19,032 - freqtrade.rpc.rpc_manager - INFO - Sending rpc message: {'type': startup, 'status': "Searching for USDT pairs to buy and sell based on [{'VolumePairList': 'VolumePairList - top 60 volume pairs.'}, {'AgeFilter': 'AgeFilter - Filtering pairs with age less than 60 days'}, {'PriceFilter': 'PriceFilter - Filtering pairs priced below 0.3%.'}, {'SpreadFilter': 'SpreadFilter - Filtering pairs with ask/bid diff above 0.50%.'}, {'RangeStabilityFilter': 'RangeStabilityFilter - Filtering pairs with rate of change below 0.03 and above 0.95 over the last 3 x 1d candles.'}, {'VolumePairList': 'VolumePairList - top 40 volume pairs.'}]"}
-2026-12-19 23:02:19,035 - freqtrade.persistence.trade_model - INFO - Found open trade: Trade(id=3, pair=KAVA/USDT, amount=3083.7, is_short=False, leverage=1, open_rate=0.05373, open_since=2026-11-14 10:30:10)
-2026-12-19 23:02:19,036 - freqtrade.persistence.trade_model - INFO - Found open trade: Trade(id=20, pair=UNI/USDT, amount=8.13, is_short=False, leverage=1, open_rate=4.222, open_since=2026-12-04 07:55:06)
-2026-12-19 23:02:19,036 - freqtrade.persistence.trade_model - INFO - Found open trade: Trade(id=39, pair=WOO/USDT, amount=12870.7, is_short=False, leverage=1, open_rate=0.01038, open_since=2026-12-19 16:55:06)
-2026-12-19 23:02:28,584 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
-2026-12-19 23:02:28,586 - freqtrade.wallets - INFO - Wallets synced.
-2026-12-19 23:02:28,586 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
-2026-12-19 23:02:28,864 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
-2026-12-19 23:02:28,865 - freqtrade.wallets - INFO - Wallets synced.
-2026-12-19 23:02:28,866 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
-2026-12-19 23:02:28,890 - freqtrade.worker - INFO - Bot heartbeat. PID=1, version='2026.11, strategy_version: v18.1.85', state='RUNNING'
-2026-12-19 23:02:29,182 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
-2026-12-19 23:02:29,184 - freqtrade.wallets - INFO - Wallets synced.
-2026-12-19 23:02:29,185 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
-2026-12-19 23:02:29,463 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
-2026-12-19 23:02:29,464 - freqtrade.wallets - INFO - Wallets synced.
-2026-12-19 23:02:29,465 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
-2026-12-19 23:02:34,193 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
-2026-12-19 23:02:34,194 - freqtrade.wallets - INFO - Wallets synced.
-2026-12-19 23:02:34,195 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
-2026-12-19 23:02:34,473 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
-2026-12-19 23:02:34,474 - freqtrade.wallets - INFO - Wallets synced.
-2026-12-19 23:02:34,475 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
-2026-12-19 23:02:39,198 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
-2026-12-19 23:02:39,200 - freqtrade.wallets - INFO - Wallets synced.
-2026-12-19 23:02:39,200 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
-2026-12-19 23:02:39,478 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
-2026-12-19 23:02:39,480 - freqtrade.wallets - INFO - Wallets synced.
-2026-12-19 23:02:39,481 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
-2026-12-19 23:02:44,182 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
-2026-12-19 23:02:44,184 - freqtrade.wallets - INFO - Wallets synced.
-2026-12-19 23:02:44,184 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
-2026-12-19 23:02:44,462 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
-2026-12-19 23:02:44,464 - freqtrade.wallets - INFO - Wallets synced.
-2026-12-19 23:02:44,464 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
-2026-12-19 23:02:49,182 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
-2026-12-19 23:02:49,184 - freqtrade.wallets - INFO - Wallets synced.
-2026-12-19 23:02:49,184 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
-2026-12-19 23:02:49,462 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
-2026-12-19 23:02:49,464 - freqtrade.wallets - INFO - Wallets synced.
-2026-12-19 23:02:49,464 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
-2026-12-19 23:02:54,181 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
-2026-12-19 23:02:54,183 - freqtrade.wallets - INFO - Wallets synced.
-2026-12-19 23:02:54,184 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
-2026-12-19 23:02:54,462 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
-2026-12-19 23:02:54,464 - freqtrade.wallets - INFO - Wallets synced.
-2026-12-19 23:02:54,464 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
-2026-12-19 23:02:59,183 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
-2026-12-19 23:02:59,185 - freqtrade.wallets - INFO - Wallets synced.
-2026-12-19 23:02:59,185 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
-2026-12-19 23:02:59,464 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
-2026-12-19 23:02:59,466 - freqtrade.wallets - INFO - Wallets synced.
-2026-12-19 23:02:59,467 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
-2026-12-19 23:03:04,183 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
-2026-12-19 23:03:04,184 - freqtrade.wallets - INFO - Wallets synced.
-2026-12-19 23:03:04,185 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
-2026-12-19 23:03:04,463 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
-2026-12-19 23:03:04,465 - freqtrade.wallets - INFO - Wallets synced.
-2026-12-19 23:03:04,465 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
-2026-12-19 23:03:09,183 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
-2026-12-19 23:03:09,184 - freqtrade.wallets - INFO - Wallets synced.
-2026-12-19 23:03:09,185 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
-2026-12-19 23:03:09,463 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
-2026-12-19 23:03:09,465 - freqtrade.wallets - INFO - Wallets synced.
-2026-12-19 23:03:09,466 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
-2026-12-19 23:03:14,183 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
-2026-12-19 23:03:14,184 - freqtrade.wallets - INFO - Wallets synced.
-2026-12-19 23:03:14,185 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
-2026-12-19 23:03:14,463 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
-2026-12-19 23:03:14,464 - freqtrade.wallets - INFO - Wallets synced.
-2026-12-19 23:03:14,465 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
-2026-12-19 23:03:19,184 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
-2026-12-19 23:03:19,185 - freqtrade.wallets - INFO - Wallets synced.
-2026-12-19 23:03:19,186 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
-2026-12-19 23:03:19,465 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
-2026-12-19 23:03:19,466 - freqtrade.wallets - INFO - Wallets synced.
-2026-12-19 23:03:19,467 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
-2026-12-19 23:03:24,183 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
-2026-12-19 23:03:24,185 - freqtrade.wallets - INFO - Wallets synced.
-2026-12-19 23:03:24,186 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
-2026-12-19 23:03:24,464 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
-2026-12-19 23:03:24,466 - freqtrade.wallets - INFO - Wallets synced.
-2026-12-19 23:03:24,466 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
-2026-12-19 23:03:28,892 - freqtrade.worker - INFO - Bot heartbeat. PID=1, version='2026.11, strategy_version: v18.1.85', state='RUNNING'
-2026-12-19 23:03:29,185 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
-2026-12-19 23:03:29,187 - freqtrade.wallets - INFO - Wallets synced.
-2026-12-19 23:03:29,188 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
-2026-12-19 23:03:29,466 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
-2026-12-19 23:03:29,468 - freqtrade.wallets - INFO - Wallets synced.
-2026-12-19 23:03:29,468 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
-2026-12-19 23:03:34,183 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
-2026-12-19 23:03:34,185 - freqtrade.wallets - INFO - Wallets synced.
-2026-12-19 23:03:34,186 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
-2026-12-19 23:03:34,464 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
-2026-12-19 23:03:34,465 - freqtrade.wallets - INFO - Wallets synced.
-2026-12-19 23:03:34,466 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
-2026-12-19 23:03:39,186 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
-2026-12-19 23:03:39,188 - freqtrade.wallets - INFO - Wallets synced.
-2026-12-19 23:03:39,189 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
-2026-12-19 23:03:39,467 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
-2026-12-19 23:03:39,469 - freqtrade.wallets - INFO - Wallets synced.
-2026-12-19 23:03:39,469 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
-2026-12-19 23:03:44,186 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
-2026-12-19 23:03:44,187 - freqtrade.wallets - INFO - Wallets synced.
-2026-12-19 23:03:44,188 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
-2026-12-19 23:03:44,467 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
-2026-12-19 23:03:44,469 - freqtrade.wallets - INFO - Wallets synced.
-2026-12-19 23:03:44,470 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
-2026-12-19 23:03:49,186 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
-2026-12-19 23:03:49,188 - freqtrade.wallets - INFO - Wallets synced.
-2026-12-19 23:03:49,189 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
-2026-12-19 23:03:49,468 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
-2026-12-19 23:03:49,469 - freqtrade.wallets - INFO - Wallets synced.
-2026-12-19 23:03:49,470 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
-2026-12-19 23:03:54,187 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
-2026-12-19 23:03:54,189 - freqtrade.wallets - INFO - Wallets synced.
-2026-12-19 23:03:54,190 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
-2026-12-19 23:03:54,468 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
-2026-12-19 23:03:54,469 - freqtrade.wallets - INFO - Wallets synced.
+nced.
 2026-12-19 23:03:54,470 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
 2026-12-19 23:03:59,186 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
 2026-12-19 23:03:59,188 - freqtrade.wallets - INFO - Wallets synced.
@@ -632,3 +237,1463 @@
 2026-12-19 23:07:07,288 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
 2026-12-19 23:07:07,290 - freqtrade.wallets - INFO - Wallets synced.
 2026-12-19 23:07:07,291 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:07:12,007 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:07:12,009 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:07:12,009 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:07:12,287 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:07:12,288 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:07:12,289 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:07:17,011 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:07:17,013 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:07:17,014 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:07:17,291 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:07:17,293 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:07:17,293 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:07:22,014 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:07:22,016 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:07:22,017 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:07:22,295 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:07:22,297 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:07:22,297 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:07:27,010 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:07:27,012 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:07:27,012 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:07:27,291 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:07:27,292 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:07:27,293 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:07:31,721 - freqtrade.worker - INFO - Bot heartbeat. PID=1, version='2026.11, strategy_version: v18.1.85', state='RUNNING'
+2026-12-19 23:07:32,010 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:07:32,012 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:07:32,013 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:07:32,290 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:07:32,291 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:07:32,292 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:07:37,008 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:07:37,010 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:07:37,011 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:07:37,289 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:07:37,290 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:07:37,291 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:07:42,010 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:07:42,012 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:07:42,012 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:07:42,290 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:07:42,292 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:07:42,292 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:07:47,010 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:07:47,012 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:07:47,013 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:07:47,290 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:07:47,292 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:07:47,292 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:07:52,014 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:07:52,016 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:07:52,017 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:07:52,294 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:07:52,296 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:07:52,296 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:07:57,017 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:07:57,019 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:07:57,020 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:07:57,297 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:07:57,299 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:07:57,300 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:08:02,014 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:08:02,016 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:08:02,016 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:08:02,295 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:08:02,297 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:08:02,297 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:08:07,011 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:08:07,012 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:08:07,013 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:08:07,291 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:08:07,292 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:08:07,293 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:08:12,009 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:08:12,011 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:08:12,011 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:08:12,290 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:08:12,291 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:08:12,292 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:08:17,010 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:08:17,011 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:08:17,012 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:08:17,289 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:08:17,291 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:08:17,291 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:08:22,013 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:08:22,015 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:08:22,015 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:08:22,293 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:08:22,295 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:08:22,295 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:08:27,011 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:08:27,012 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:08:27,013 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:08:27,291 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:08:27,293 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:08:27,293 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:08:31,723 - freqtrade.worker - INFO - Bot heartbeat. PID=1, version='2026.11, strategy_version: v18.1.85', state='RUNNING'
+2026-12-19 23:08:32,011 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:08:32,013 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:08:32,014 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:08:32,291 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:08:32,293 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:08:32,293 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:08:37,011 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:08:37,013 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:08:37,013 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:08:37,291 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:08:37,292 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:08:37,293 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:08:42,012 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:08:42,013 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:08:42,014 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:08:42,292 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:08:42,294 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:08:42,294 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:08:47,011 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:08:47,013 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:08:47,013 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:08:47,291 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:08:47,293 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:08:47,293 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:08:52,014 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:08:52,015 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:08:52,016 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:08:52,293 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:08:52,295 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:08:52,295 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:08:57,011 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:08:57,013 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:08:57,013 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:08:57,291 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:08:57,293 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:08:57,294 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:09:02,024 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:09:02,025 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:09:02,026 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:09:02,304 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:09:02,306 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:09:02,307 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:09:07,013 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:09:07,015 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:09:07,016 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:09:07,293 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:09:07,295 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:09:07,296 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:09:12,014 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:09:12,015 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:09:12,016 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:09:12,294 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:09:12,296 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:09:12,296 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:09:17,012 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:09:17,014 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:09:17,015 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:09:17,292 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:09:17,294 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:09:17,294 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:09:22,014 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:09:22,016 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:09:22,016 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:09:22,294 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:09:22,296 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:09:22,297 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:09:27,013 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:09:27,014 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:09:27,015 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:09:27,292 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:09:27,294 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:09:27,294 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:09:31,726 - freqtrade.worker - INFO - Bot heartbeat. PID=1, version='2026.11, strategy_version: v18.1.85', state='RUNNING'
+2026-12-19 23:09:32,014 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:09:32,015 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:09:32,016 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:09:32,294 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:09:32,295 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:09:32,296 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:09:37,013 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:09:37,015 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:09:37,016 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:09:37,293 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:09:37,295 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:09:37,296 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:09:42,017 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:09:42,019 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:09:42,019 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:09:42,297 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:09:42,299 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:09:42,300 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:09:47,014 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:09:47,016 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:09:47,016 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:09:47,294 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:09:47,295 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:09:47,296 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:09:52,014 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:09:52,016 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:09:52,017 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:09:52,294 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:09:52,295 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:09:52,296 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:09:57,015 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:09:57,016 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:09:57,017 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:09:57,295 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:09:57,296 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:09:57,297 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:10:06,242 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:10:06,244 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:10:06,244 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:10:06,522 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:10:06,524 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:10:06,524 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:10:06,836 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:10:06,837 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:10:06,838 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:10:07,116 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:10:07,117 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:10:07,118 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:10:11,835 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:10:11,837 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:10:11,838 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:10:12,115 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:10:12,117 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:10:12,118 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:10:16,836 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:10:16,837 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:10:16,838 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:10:17,116 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:10:17,118 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:10:17,118 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:10:21,838 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:10:21,840 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:10:21,841 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:10:22,119 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:10:22,121 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:10:22,121 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:10:26,838 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:10:26,839 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:10:26,840 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:10:27,118 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:10:27,120 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:10:27,121 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:10:31,838 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:10:31,840 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:10:31,841 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:10:32,119 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:10:32,121 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:10:32,122 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:10:36,548 - freqtrade.worker - INFO - Bot heartbeat. PID=1, version='2026.11, strategy_version: v18.1.85', state='RUNNING'
+2026-12-19 23:10:36,846 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:10:36,848 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:10:36,848 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:10:37,127 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:10:37,129 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:10:37,129 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:10:41,839 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:10:41,841 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:10:41,841 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:10:42,119 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:10:42,121 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:10:42,195 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:10:46,841 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:10:46,843 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:10:46,844 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:10:47,122 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:10:47,124 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:10:47,125 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:10:51,839 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:10:51,841 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:10:51,842 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:10:52,121 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:10:52,122 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:10:52,123 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:10:56,841 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:10:56,842 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:10:56,843 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:10:57,122 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:10:57,123 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:10:57,124 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:11:01,843 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:11:01,845 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:11:01,846 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:11:02,125 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:11:02,127 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:11:02,128 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:11:06,842 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:11:06,844 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:11:06,845 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:11:07,123 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:11:07,125 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:11:07,125 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:11:11,841 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:11:11,842 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:11:11,843 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:11:12,121 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:11:12,123 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:11:12,124 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:11:16,847 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:11:16,849 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:11:16,850 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:11:17,128 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:11:17,130 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:11:17,131 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:11:21,843 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:11:21,844 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:11:21,845 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:11:22,124 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:11:22,125 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:11:22,126 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:11:26,842 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:11:26,844 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:11:26,845 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:11:27,123 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:11:27,125 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:11:27,126 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:11:31,841 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:11:31,843 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:11:31,844 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:11:32,122 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:11:32,124 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:11:32,124 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:11:36,551 - freqtrade.worker - INFO - Bot heartbeat. PID=1, version='2026.11, strategy_version: v18.1.85', state='RUNNING'
+2026-12-19 23:11:36,842 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:11:36,843 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:11:36,844 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:11:37,122 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:11:37,124 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:11:37,125 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:11:41,842 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:11:41,844 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:11:41,844 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:11:42,123 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:11:42,125 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:11:42,125 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:11:46,843 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:11:46,844 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:11:46,845 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:11:47,123 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:11:47,125 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:11:47,125 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:11:51,847 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:11:51,849 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:11:51,849 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:11:52,128 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:11:52,130 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:11:52,131 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:11:56,844 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:11:56,846 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:11:56,847 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:11:57,125 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:11:57,127 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:11:57,127 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:12:01,844 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:12:01,846 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:12:01,846 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:12:02,124 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:12:02,126 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:12:02,127 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:12:06,843 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:12:06,845 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:12:06,846 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:12:07,126 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:12:07,128 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:12:07,128 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:12:11,843 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:12:11,845 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:12:11,845 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:12:12,124 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:12:12,125 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:12:12,126 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:12:16,844 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:12:16,846 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:12:16,846 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:12:17,125 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:12:17,126 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:12:17,127 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:12:21,844 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:12:21,846 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:12:21,847 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:12:22,126 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:12:22,128 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:12:22,129 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:12:26,845 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:12:26,846 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:12:26,847 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:12:27,125 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:12:27,127 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:12:27,128 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:12:31,847 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:12:31,849 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:12:31,849 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:12:32,128 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:12:32,130 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:12:32,130 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:12:36,553 - freqtrade.worker - INFO - Bot heartbeat. PID=1, version='2026.11, strategy_version: v18.1.85', state='RUNNING'
+2026-12-19 23:12:36,845 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:12:36,847 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:12:36,847 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:12:37,126 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:12:37,127 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:12:37,128 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:12:41,847 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:12:41,849 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:12:41,850 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:12:42,129 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:12:42,131 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:12:42,132 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:12:46,846 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:12:46,847 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:12:46,848 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:12:47,127 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:12:47,129 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:12:47,129 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:12:51,844 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:12:51,846 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:12:51,847 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:12:52,125 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:12:52,127 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:12:52,127 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:12:56,846 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:12:56,848 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:12:56,849 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:12:57,127 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:12:57,129 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:12:57,129 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:13:01,847 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:13:01,848 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:13:01,849 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:13:02,128 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:13:02,129 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:13:02,130 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:13:06,845 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:13:06,847 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:13:06,848 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:13:07,126 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:13:07,127 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:13:07,128 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:13:11,846 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:13:11,847 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:13:11,848 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:13:12,127 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:13:12,128 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:13:12,129 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:13:16,846 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:13:16,847 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:13:16,848 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:13:17,126 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:13:17,128 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:13:17,128 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:13:21,846 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:13:21,848 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:13:21,848 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:13:22,127 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:13:22,128 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:13:22,129 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:13:26,846 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:13:26,848 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:13:26,849 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:13:27,127 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:13:27,129 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:13:27,130 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:13:31,847 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:13:31,848 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:13:31,849 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:13:32,128 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:13:32,129 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:13:32,130 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:13:36,556 - freqtrade.worker - INFO - Bot heartbeat. PID=1, version='2026.11, strategy_version: v18.1.85', state='RUNNING'
+2026-12-19 23:13:36,851 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:13:36,853 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:13:36,853 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:13:37,134 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:13:37,136 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:13:37,137 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:13:41,848 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:13:41,850 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:13:41,850 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:13:42,129 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:13:42,130 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:13:42,131 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:13:46,848 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:13:46,849 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:13:46,850 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:13:47,129 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:13:47,131 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:13:47,131 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:13:51,847 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:13:51,849 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:13:51,849 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:13:52,129 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:13:52,130 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:13:52,131 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:13:56,849 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:13:56,850 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:13:56,851 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:13:57,129 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:13:57,130 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:13:57,131 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:14:01,846 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:14:01,847 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:14:01,848 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:14:02,127 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:14:02,128 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:14:02,129 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:14:06,847 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:14:06,848 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:14:06,849 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:14:07,127 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:14:07,129 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:14:07,129 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:14:11,846 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:14:11,848 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:14:11,848 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:14:12,126 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:14:12,128 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:14:12,128 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:14:16,847 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:14:16,849 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:14:16,849 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:14:17,127 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:14:17,129 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:14:17,130 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:14:21,846 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:14:21,848 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:14:21,848 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:14:22,126 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:14:22,127 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:14:22,128 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:14:26,848 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:14:26,850 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:14:26,851 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:14:27,129 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:14:27,130 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:14:27,131 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:14:31,848 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:14:31,850 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:14:31,850 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:14:32,128 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:14:32,129 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:14:32,130 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:14:36,559 - freqtrade.worker - INFO - Bot heartbeat. PID=1, version='2026.11, strategy_version: v18.1.85', state='RUNNING'
+2026-12-19 23:14:36,850 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:14:36,852 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:14:36,852 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:14:37,131 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:14:37,132 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:14:37,133 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:14:41,848 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:14:41,850 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:14:41,850 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:14:42,128 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:14:42,130 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:14:42,130 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:14:46,848 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:14:46,850 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:14:46,850 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:14:47,128 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:14:47,130 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:14:47,131 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:14:51,849 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:14:51,851 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:14:51,851 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:14:52,129 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:14:52,130 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:14:52,131 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:14:56,848 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:14:56,850 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:14:56,851 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:14:57,129 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:14:57,130 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:14:57,131 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:15:07,380 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:15:07,381 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:15:07,382 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:15:07,661 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:15:07,662 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:15:07,663 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:15:08,202 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:15:08,204 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:15:08,205 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:15:08,483 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:15:08,484 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:15:08,485 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:15:12,977 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:15:12,979 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:15:12,980 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:15:13,259 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:15:13,260 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:15:13,261 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:15:17,983 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:15:17,984 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:15:17,985 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:15:18,263 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:15:18,264 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:15:18,265 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:15:22,974 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:15:22,976 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:15:22,976 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:15:23,254 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:15:23,255 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:15:23,256 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:15:27,975 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:15:27,976 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:15:27,977 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:15:28,255 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:15:28,256 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:15:28,257 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:15:32,976 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:15:32,977 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:15:32,978 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:15:33,257 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:15:33,258 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:15:33,259 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:15:37,686 - freqtrade.worker - INFO - Bot heartbeat. PID=1, version='2026.11, strategy_version: v18.1.85', state='RUNNING'
+2026-12-19 23:15:37,977 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:15:37,978 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:15:37,979 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:15:38,258 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:15:38,259 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:15:38,260 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:15:42,977 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:15:42,978 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:15:42,979 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:15:43,257 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:15:43,258 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:15:43,259 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:15:47,980 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:15:47,982 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:15:47,983 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:15:48,261 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:15:48,263 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:15:48,264 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:15:52,976 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:15:52,978 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:15:52,978 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:15:53,256 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:15:53,257 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:15:53,258 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:15:57,978 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:15:57,980 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:15:57,981 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:15:58,259 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:15:58,261 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:15:58,261 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:16:02,975 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:16:02,977 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:16:02,977 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:16:03,256 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:16:03,257 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:16:03,258 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:16:07,979 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:16:07,980 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:16:07,981 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:16:08,259 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:16:08,260 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:16:08,261 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:16:12,976 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:16:12,978 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:16:12,979 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:16:13,257 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:16:13,258 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:16:13,259 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:16:17,979 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:16:17,980 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:16:17,981 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:16:18,260 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:16:18,262 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:16:18,263 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:16:22,978 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:16:22,979 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:16:22,980 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:16:23,259 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:16:23,261 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:16:23,261 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:16:27,976 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:16:27,978 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:16:27,979 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:16:28,257 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:16:28,258 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:16:28,259 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:16:32,978 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:16:32,980 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:16:32,980 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:16:33,257 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:16:33,259 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:16:33,260 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:16:37,689 - freqtrade.worker - INFO - Bot heartbeat. PID=1, version='2026.11, strategy_version: v18.1.85', state='RUNNING'
+2026-12-19 23:16:37,979 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:16:37,980 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:16:37,981 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:16:38,258 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:16:38,260 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:16:38,260 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:16:42,978 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:16:42,980 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:16:42,980 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:16:43,258 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:16:43,259 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:16:43,260 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:16:47,978 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:16:47,979 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:16:47,980 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:16:48,258 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:16:48,260 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:16:48,260 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:16:52,979 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:16:52,980 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:16:52,981 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:16:53,259 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:16:53,261 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:16:53,262 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:16:57,979 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:16:57,980 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:16:57,981 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:16:58,259 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:16:58,260 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:16:58,261 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:17:02,979 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:17:02,981 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:17:02,982 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:17:03,259 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:17:03,261 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:17:03,261 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:17:07,981 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:17:07,982 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:17:07,983 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:17:08,261 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:17:08,263 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:17:08,264 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:17:12,976 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:17:12,977 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:17:12,978 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:17:13,256 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:17:13,257 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:17:13,258 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:17:17,980 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:17:17,981 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:17:17,982 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:17:18,259 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:17:18,261 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:17:18,261 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:17:22,980 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:17:22,981 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:17:22,982 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:17:23,261 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:17:23,262 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:17:23,263 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:17:27,979 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:17:27,980 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:17:27,981 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:17:28,259 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:17:28,260 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:17:28,261 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:17:32,978 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:17:32,980 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:17:32,981 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:17:33,259 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:17:33,260 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:17:33,261 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:17:37,691 - freqtrade.worker - INFO - Bot heartbeat. PID=1, version='2026.11, strategy_version: v18.1.85', state='RUNNING'
+2026-12-19 23:17:37,979 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:17:37,981 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:17:37,981 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:17:38,259 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:17:38,261 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:17:38,261 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:17:42,980 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:17:42,982 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:17:42,983 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:17:43,260 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:17:43,261 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:17:43,262 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:17:47,980 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:17:47,982 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:17:47,983 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:17:48,260 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:17:48,261 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:17:48,262 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:17:52,983 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:17:52,984 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:17:52,985 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:17:53,263 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:17:53,264 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:17:53,265 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:17:57,984 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:17:57,986 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:17:57,987 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:17:58,264 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:17:58,266 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:17:58,267 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:18:02,984 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:18:02,985 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:18:02,986 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:18:03,264 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:18:03,265 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:18:03,266 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:18:07,981 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:18:07,982 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:18:07,983 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:18:08,261 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:18:08,263 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:18:08,263 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:18:12,983 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:18:12,984 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:18:12,985 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:18:13,263 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:18:13,264 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:18:13,265 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:18:17,986 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:18:17,988 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:18:17,989 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:18:18,267 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:18:18,268 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:18:18,269 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:18:22,983 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:18:22,985 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:18:22,985 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:18:23,264 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:18:23,266 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:18:23,267 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:18:27,985 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:18:27,987 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:18:27,987 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:18:28,268 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:18:28,270 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:18:28,271 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:18:32,985 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:18:32,987 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:18:32,988 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:18:33,266 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:18:33,268 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:18:33,269 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:18:37,694 - freqtrade.worker - INFO - Bot heartbeat. PID=1, version='2026.11, strategy_version: v18.1.85', state='RUNNING'
+2026-12-19 23:18:37,983 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:18:37,985 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:18:37,986 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:18:38,264 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:18:38,265 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:18:38,266 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:18:42,984 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:18:42,986 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:18:42,987 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:18:43,265 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:18:43,266 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:18:43,267 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:18:47,985 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:18:47,987 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:18:47,987 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:18:48,266 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:18:48,267 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:18:48,268 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:18:52,985 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:18:52,987 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:18:52,987 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:18:53,265 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:18:53,267 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:18:53,267 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:18:57,985 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:18:57,988 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:18:57,989 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:18:58,267 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:18:58,269 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:18:58,269 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:19:02,985 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:19:02,987 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:19:02,988 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:19:03,266 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:19:03,268 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:19:03,268 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:19:07,986 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:19:07,988 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:19:07,989 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:19:08,267 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:19:08,269 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:19:08,270 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:19:12,987 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:19:12,989 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:19:12,990 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:19:13,268 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:19:13,269 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:19:13,270 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:19:17,994 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:19:17,996 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:19:17,997 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:19:18,275 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:19:18,276 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:19:18,277 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:19:22,985 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:19:22,987 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:19:22,987 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:19:23,266 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:19:23,268 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:19:23,269 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:19:27,987 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:19:27,989 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:19:27,989 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:19:28,267 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:19:28,269 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:19:28,270 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:19:32,986 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:19:32,987 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:19:32,988 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:19:33,267 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:19:33,268 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:19:33,269 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:19:37,697 - freqtrade.worker - INFO - Bot heartbeat. PID=1, version='2026.11, strategy_version: v18.1.85', state='RUNNING'
+2026-12-19 23:19:37,988 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:19:37,989 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:19:37,990 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:19:38,268 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:19:38,270 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:19:38,270 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:19:42,987 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:19:42,989 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:19:42,990 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:19:43,268 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:19:43,269 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:19:43,270 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:19:47,987 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:19:47,989 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:19:47,990 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:19:48,268 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:19:48,269 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:19:48,270 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:19:52,988 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:19:52,989 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:19:52,990 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:19:53,268 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:19:53,270 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:19:53,270 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:19:57,988 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:19:57,990 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:19:57,990 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:19:58,269 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:19:58,271 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:19:58,271 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:20:06,185 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:20:06,187 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:20:06,188 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:20:06,466 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:20:06,467 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:20:06,468 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:20:06,779 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:20:06,781 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:20:06,782 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:20:07,060 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:20:07,062 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:20:07,062 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:20:11,780 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:20:11,782 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:20:11,782 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:20:12,060 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:20:12,062 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:20:12,062 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:20:16,780 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:20:16,781 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:20:16,782 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:20:17,060 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:20:17,062 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:20:17,062 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:20:21,779 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:20:21,780 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:20:21,781 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:20:22,059 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:20:22,060 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:20:22,061 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:20:26,783 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:20:26,785 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:20:26,786 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:20:27,064 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:20:27,065 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:20:27,066 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:20:31,781 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:20:31,783 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:20:31,783 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:20:32,062 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:20:32,063 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:20:32,064 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:20:36,779 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:20:36,781 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:20:36,781 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:20:37,060 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:20:37,062 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:20:37,063 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:20:41,491 - freqtrade.worker - INFO - Bot heartbeat. PID=1, version='2026.11, strategy_version: v18.1.85', state='RUNNING'
+2026-12-19 23:20:41,779 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:20:41,781 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:20:41,782 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:20:42,059 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:20:42,061 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:20:42,062 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:20:46,780 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:20:46,782 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:20:46,782 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:20:47,061 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:20:47,062 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:20:47,063 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:20:51,780 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:20:51,782 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:20:51,783 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:20:52,060 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:20:52,062 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:20:52,063 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:20:56,780 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:20:56,782 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:20:56,783 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:20:57,060 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:20:57,062 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:20:57,063 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:21:01,781 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:21:01,782 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:21:01,783 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:21:02,061 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:21:02,062 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:21:02,063 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:21:06,781 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:21:06,783 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:21:06,783 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:21:07,061 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:21:07,063 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:21:07,063 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:21:11,782 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:21:11,783 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:21:11,784 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:21:12,061 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:21:12,063 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:21:12,064 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:21:16,784 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:21:16,785 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:21:16,786 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:21:17,064 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:21:17,065 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:21:17,066 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:21:21,782 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:21:21,784 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:21:21,784 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:21:22,062 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:21:22,064 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:21:22,064 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:21:26,782 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:21:26,784 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:21:26,784 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:21:27,062 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:21:27,064 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:21:27,064 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:21:31,783 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:21:31,784 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:21:31,785 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:21:32,063 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:21:32,065 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:21:32,066 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:21:36,782 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:21:36,783 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:21:36,784 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:21:37,061 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:21:37,063 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:21:37,064 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:21:41,494 - freqtrade.worker - INFO - Bot heartbeat. PID=1, version='2026.11, strategy_version: v18.1.85', state='RUNNING'
+2026-12-19 23:21:41,782 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:21:41,784 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:21:41,784 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:21:42,062 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:21:42,064 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:21:42,064 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:21:46,783 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:21:46,784 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:21:46,785 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:21:47,063 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:21:47,064 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:21:47,065 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:21:51,779 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:21:51,780 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:21:51,781 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:21:52,059 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:21:52,061 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:21:52,061 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:21:56,778 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:21:56,780 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:21:56,780 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:21:57,059 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:21:57,060 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:21:57,061 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:22:01,782 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:22:01,784 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:22:01,785 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:22:02,063 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:22:02,064 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:22:02,065 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:22:06,783 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:22:06,784 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:22:06,785 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:22:07,063 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:22:07,065 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:22:07,065 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:22:11,785 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:22:11,786 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:22:11,787 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:22:12,065 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:22:12,066 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:22:12,067 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:22:16,784 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:22:16,785 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:22:16,786 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:22:17,064 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:22:17,065 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:22:17,066 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:22:21,783 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:22:21,785 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:22:21,785 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:22:22,063 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:22:22,065 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:22:22,065 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:22:26,784 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:22:26,785 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:22:26,786 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:22:27,064 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:22:27,065 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:22:27,066 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:22:31,796 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:22:31,797 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:22:31,798 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:22:32,076 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:22:32,077 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:22:32,078 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:22:36,784 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:22:36,786 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:22:36,786 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:22:37,064 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:22:37,066 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:22:37,066 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:22:41,496 - freqtrade.worker - INFO - Bot heartbeat. PID=1, version='2026.11, strategy_version: v18.1.85', state='RUNNING'
+2026-12-19 23:22:41,785 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:22:41,786 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:22:41,787 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:22:42,065 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:22:42,066 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:22:42,067 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:22:46,784 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:22:46,786 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:22:46,786 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:22:47,065 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:22:47,066 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:22:47,067 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:22:51,786 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:22:51,787 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:22:51,788 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:22:52,066 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:22:52,068 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:22:52,069 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:22:56,786 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:22:56,787 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:22:56,788 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:22:57,065 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:22:57,067 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:22:57,067 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:23:01,786 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:23:01,787 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:23:01,788 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:23:02,066 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:23:02,067 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:23:02,068 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:23:06,786 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:23:06,787 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:23:06,788 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:23:07,066 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:23:07,067 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:23:07,068 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:23:11,799 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:23:11,801 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:23:11,802 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:23:12,080 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:23:12,081 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:23:12,082 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:23:16,788 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:23:16,789 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:23:16,790 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:23:17,068 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:23:17,069 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:23:17,070 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:23:21,787 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:23:21,789 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:23:21,790 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:23:22,068 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:23:22,069 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:23:22,070 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:23:26,786 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:23:26,787 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:23:26,788 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:23:27,066 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:23:27,068 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:23:27,068 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:23:31,786 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:23:31,788 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:23:31,788 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:23:32,066 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:23:32,067 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:23:32,068 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:23:36,788 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:23:36,790 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:23:36,790 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:23:37,068 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:23:37,070 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:23:37,070 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:23:41,499 - freqtrade.worker - INFO - Bot heartbeat. PID=1, version='2026.11, strategy_version: v18.1.85', state='RUNNING'
+2026-12-19 23:23:41,790 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:23:41,792 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:23:41,792 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:23:42,071 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:23:42,073 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:23:42,074 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:23:46,788 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:23:46,789 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:23:46,790 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:23:47,068 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:23:47,069 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:23:47,070 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:23:51,794 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:23:51,796 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:23:51,797 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:23:52,075 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:23:52,076 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:23:52,077 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:23:56,789 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:23:56,790 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:23:56,791 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:23:57,069 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:23:57,070 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:23:57,071 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:24:01,789 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:24:01,791 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:24:01,792 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:24:02,070 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:24:02,072 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:24:02,073 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:24:06,788 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:24:06,790 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:24:06,791 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:24:07,069 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:24:07,070 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:24:07,071 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:24:11,792 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:24:11,793 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:24:11,794 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:24:12,072 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:24:12,074 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:24:12,074 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:24:16,791 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:24:16,793 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:24:16,793 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:24:17,071 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:24:17,072 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:24:17,073 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:24:21,790 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:24:21,792 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:24:21,792 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:24:22,071 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:24:22,073 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:24:22,073 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:24:26,789 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:24:26,791 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:24:26,792 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:24:27,070 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:24:27,072 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:24:27,073 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:24:31,790 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:24:31,792 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:24:31,793 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:24:32,070 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:24:32,072 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:24:32,073 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:24:36,790 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:24:36,792 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:24:36,792 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:24:37,070 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:24:37,071 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:24:37,072 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:24:41,501 - freqtrade.worker - INFO - Bot heartbeat. PID=1, version='2026.11, strategy_version: v18.1.85', state='RUNNING'
+2026-12-19 23:24:41,792 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:24:41,794 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:24:41,795 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:24:42,074 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:24:42,076 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:24:42,076 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:24:46,790 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:24:46,791 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:24:46,792 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:24:47,070 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:24:47,071 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:24:47,072 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:24:51,789 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:24:51,791 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:24:51,792 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:24:52,069 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:24:52,071 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:24:52,072 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:24:56,789 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:24:56,791 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:24:56,792 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:24:57,070 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:24:57,071 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:24:57,072 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:25:06,010 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:25:06,012 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:25:06,013 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:25:06,291 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:25:06,293 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:25:06,293 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:25:06,606 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:25:06,607 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:25:06,608 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:25:06,886 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:25:06,887 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:25:06,888 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:25:11,601 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:25:11,603 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:25:11,604 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:25:11,881 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:25:11,883 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:25:11,884 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:25:16,604 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:25:16,606 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:25:16,606 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:25:16,885 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:25:16,886 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:25:16,887 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:25:21,611 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:25:21,613 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:25:21,614 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:25:21,892 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:25:21,894 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:25:21,894 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:25:26,603 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:25:26,604 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:25:26,605 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:25:26,883 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:25:26,885 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:25:26,885 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:25:31,606 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:25:31,608 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:25:31,608 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:25:31,886 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:25:31,887 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:25:31,888 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:25:36,605 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:25:36,606 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:25:36,607 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:25:36,884 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:25:36,886 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:25:36,887 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:25:41,606 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:25:41,608 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:25:41,608 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:25:41,887 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:25:41,888 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:25:41,889 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:25:46,317 - freqtrade.worker - INFO - Bot heartbeat. PID=1, version='2026.11, strategy_version: v18.1.85', state='RUNNING'
+2026-12-19 23:25:46,612 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:25:46,614 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:25:46,615 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:25:46,893 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:25:46,894 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:25:46,895 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:25:51,606 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:25:51,607 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:25:51,608 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:25:51,886 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:25:51,887 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:25:51,888 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:25:56,606 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:25:56,608 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:25:56,608 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:25:56,886 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:25:56,888 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:25:56,888 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:26:01,607 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:26:01,609 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:26:01,609 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:26:01,887 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:26:01,889 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:26:01,890 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:26:06,606 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:26:06,608 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:26:06,608 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:26:06,886 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:26:06,888 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:26:06,889 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:26:11,606 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:26:11,607 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:26:11,608 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:26:11,886 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:26:11,887 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:26:11,888 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:26:16,608 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:26:16,610 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:26:16,611 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:26:16,889 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:26:16,890 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:26:16,891 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:26:21,613 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:26:21,614 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:26:21,615 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:26:21,893 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:26:21,895 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:26:21,896 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:26:26,607 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:26:26,609 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:26:26,610 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:26:26,887 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:26:26,889 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:26:26,890 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:26:31,610 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:26:31,611 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:26:31,612 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:26:31,892 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:26:31,893 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:26:31,894 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:26:36,608 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:26:36,610 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:26:36,611 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:26:36,888 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:26:36,890 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:26:36,891 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:26:41,610 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:26:41,612 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:26:41,612 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:26:41,891 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:26:41,892 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:26:41,893 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:26:46,319 - freqtrade.worker - INFO - Bot heartbeat. PID=1, version='2026.11, strategy_version: v18.1.85', state='RUNNING'
+2026-12-19 23:26:46,608 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:26:46,610 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:26:46,610 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:26:46,890 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:26:46,892 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:26:46,892 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:26:51,610 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:26:51,611 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:26:51,612 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:26:51,890 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:26:51,891 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:26:51,892 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:26:56,609 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:26:56,610 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:26:56,611 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:26:56,889 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:26:56,891 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:26:56,891 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:27:01,610 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:27:01,611 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:27:01,612 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:27:01,890 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:27:01,892 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:27:01,892 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
+2026-12-19 23:27:06,609 - freqtrade.freqtradebot - INFO - Exit for KAVA/USDT detected. Reason: stop_loss
+2026-12-19 23:27:06,611 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:27:06,611 - freqtrade.freqtradebot - INFO - User denied exit for KAVA/USDT.
+2026-12-19 23:27:06,890 - freqtrade.freqtradebot - INFO - Exit for WOO/USDT detected. Reason: stop_loss
+2026-12-19 23:27:06,891 - freqtrade.wallets - INFO - Wallets synced.
+2026-12-19 23:27:06,892 - freqtrade.freqtradebot - INFO - User denied exit for WOO/USDT.
