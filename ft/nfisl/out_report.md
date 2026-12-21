@@ -1,8 +1,8 @@
-# nfisl (demo) — 2026-12-20 23:51 UTC
+# nfisl (demo) — 2026-12-21 00:11 UTC
 
-**Balance:** 1079.58 USDT (start 1000, +79.58, +7.96%)
-**Closed trades:** 35, wins 35 (100%)
-**Open now:** 4
+**Balance:** 997.28 USDT (start 1000, -2.72, -0.27%)
+**Closed trades:** 36, wins 35 (97%)
+**Open now:** 3
 
 | Pair | Opened | Closed | Profit | Reason |
 |---|---|---|---|---|
