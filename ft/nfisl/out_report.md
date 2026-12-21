@@ -1,8 +1,8 @@
-# nfisl (demo) — 2026-12-21 01:51 UTC
+# nfisl (demo) — 2026-12-21 02:11 UTC
 
-**Balance:** 997.28 USDT (start 1000, -2.72, -0.27%)
-**Closed trades:** 36, wins 35 (97%)
-**Open now:** 3
+**Balance:** 1002.72 USDT (start 1000, +2.72, +0.27%)
+**Closed trades:** 37, wins 36 (97%)
+**Open now:** 2
 
 | Pair | Opened | Closed | Profit | Reason |
 |---|---|---|---|---|
@@ -20,4 +20,4 @@
 | MARSCOIN/USDT | 2026-12-12 09:10 | 2026-12-13 05:44 | +0.38 | exit_profit_long_scalp_t_0_1_m ( 161 ) |
 | ZEC/USDT | 2026-12-14 22:38 | 2026-12-17 15:48 | +4.79 | exit_profit_long_tc_t_3_1_m ( 141 145 ) |
 | WOO/USDT | 2026-12-19 16:55 | open | +0.00 |  |
-| CKB/USDT | 2026-12-20 22:35 | open | +0.00 |  |
+| CKB/USDT | 2026-12-20 22:35 | 2026-12-21 01:55 | +5.45 | exit_long_scalp_d_4_1 ( 173 ) |
