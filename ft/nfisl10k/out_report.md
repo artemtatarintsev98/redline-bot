@@ -1,8 +1,8 @@
-# nfisl10k (demo) — 2026-12-23 16:59 UTC
+# nfisl10k (demo) — 2026-12-23 17:19 UTC
 
 **Balance:** 10071.65 USDT (start 10000, +71.65, +0.72%)
 **Closed trades:** 5, wins 5 (100%)
-**Open now:** 1
+**Open now:** 2
 
 | Pair | Opened | Closed | Profit | Reason |
 |---|---|---|---|---|
@@ -12,3 +12,4 @@
 | RAY/USDT | 2026-12-20 05:10 | 2026-12-20 14:01 | +1.14 | exit_profit_long_scalp_t_0_1_m ( 171 ) |
 | CKB/USDT | 2026-12-20 22:35 | 2026-12-21 01:55 | +37.23 | exit_long_scalp_d_4_1 ( 173 ) |
 | ZEC/USDT | 2026-12-23 14:40 | 2026-12-23 14:44 | +9.37 | exit_long_tc_u_1 ( 141 142 ) |
+| DIA/USDT | 2026-12-23 17:05 | open | +0.00 |  |
