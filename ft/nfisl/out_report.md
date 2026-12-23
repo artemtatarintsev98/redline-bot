@@ -1,8 +1,8 @@
-# nfisl (demo) — 2026-12-23 20:25 UTC
+# nfisl (demo) — 2026-12-23 20:45 UTC
 
-**Balance:** 1003.68 USDT (start 1000, +3.68, +0.37%)
-**Closed trades:** 39, wins 37 (95%)
-**Open now:** 2
+**Balance:** 1009.91 USDT (start 1000, +9.91, +0.99%)
+**Closed trades:** 40, wins 38 (95%)
+**Open now:** 1
 
 | Pair | Opened | Closed | Profit | Reason |
 |---|---|---|---|---|
@@ -19,5 +19,5 @@
 | ZEC/USDT | 2026-12-14 22:38 | 2026-12-17 15:48 | +4.79 | exit_profit_long_tc_t_3_1_m ( 141 145 ) |
 | WOO/USDT | 2026-12-19 16:55 | open | +0.00 |  |
 | CKB/USDT | 2026-12-20 22:35 | 2026-12-21 01:55 | +5.45 | exit_long_scalp_d_4_1 ( 173 ) |
-| ZEC/USDT | 2026-12-23 14:43 | open | +0.00 |  |
+| ZEC/USDT | 2026-12-23 14:43 | 2026-12-23 20:36 | +6.23 | exit_long_tc_d_5_1 ( 141 142 ) |
 | DIA/USDT | 2026-12-23 17:05 | 2026-12-23 17:38 | +1.04 | exit_profit_long_normal_t_0_1_m ( 5 ) |
