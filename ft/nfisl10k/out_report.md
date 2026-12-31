@@ -1,8 +1,8 @@
-# nfisl10k (demo) — 2026-12-31 19:49 UTC
+# nfisl10k (demo) — 2026-12-31 20:09 UTC
 
 **Balance:** 10123.70 USDT (start 10000, +123.70, +1.24%)
 **Closed trades:** 9, wins 9 (100%)
-**Open now:** 1
+**Open now:** 2
 
 | Pair | Opened | Closed | Profit | Reason |
 |---|---|---|---|---|
@@ -16,3 +16,4 @@
 | SENT/USDT | 2026-12-29 19:55 | 2026-12-30 05:42 | +16.25 | exit_profit_long_scalp_t_1_1_m ( 173 ) |
 | BANANA/USDT | 2026-12-30 21:23 | 2026-12-31 05:10 | +8.14 | exit_profit_long_normal_t_0_1_m ( 1 ) |
 | CTSI/USDT | 2026-12-31 00:30 | 2026-12-31 01:25 | +20.35 | exit_long_quick_q_3 ( 47 ) |
+| AMP/USDT | 2026-12-31 20:00 | open | +0.00 |  |
