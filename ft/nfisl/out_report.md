@@ -1,8 +1,8 @@
-# nfisl (demo) — 2026-12-31 04:50 UTC
+# nfisl (demo) — 2026-12-31 05:10 UTC
 
-**Balance:** 1009.91 USDT (start 1000, +9.91, +0.99%)
-**Closed trades:** 40, wins 38 (95%)
-**Open now:** 2
+**Balance:** 1010.61 USDT (start 1000, +10.61, +1.06%)
+**Closed trades:** 41, wins 39 (95%)
+**Open now:** 1
 
 | Pair | Opened | Closed | Profit | Reason |
 |---|---|---|---|---|
@@ -20,4 +20,4 @@
 | CKB/USDT | 2026-12-20 22:35 | 2026-12-21 01:55 | +5.45 | exit_long_scalp_d_4_1 ( 173 ) |
 | ZEC/USDT | 2026-12-23 14:43 | 2026-12-23 20:36 | +6.23 | exit_long_tc_d_5_1 ( 141 142 ) |
 | DIA/USDT | 2026-12-23 17:05 | 2026-12-23 17:38 | +1.04 | exit_profit_long_normal_t_0_1_m ( 5 ) |
-| BANANA/USDT | 2026-12-30 21:23 | open | +0.00 |  |
+| BANANA/USDT | 2026-12-30 21:23 | 2026-12-31 05:10 | +0.70 | exit_profit_long_normal_t_0_1_m ( 1 ) |
