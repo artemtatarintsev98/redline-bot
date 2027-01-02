@@ -1,8 +1,8 @@
-# nfisl (demo) — 2027-01-02 18:37 UTC
+# nfisl (demo) — 2027-01-02 18:57 UTC
 
-**Balance:** 1016.02 USDT (start 1000, +16.02, +1.60%)
-**Closed trades:** 43, wins 41 (95%)
-**Open now:** 3
+**Balance:** 1017.26 USDT (start 1000, +17.26, +1.73%)
+**Closed trades:** 44, wins 42 (95%)
+**Open now:** 2
 
 | Pair | Opened | Closed | Profit | Reason |
 |---|---|---|---|---|
@@ -19,5 +19,5 @@
 | BANANA/USDT | 2026-12-30 21:23 | 2026-12-31 05:10 | +0.70 | exit_profit_long_normal_t_0_1_m ( 1 ) |
 | AMP/USDT | 2026-12-31 20:05 | 2027-01-01 00:45 | +2.68 | exit_long_quick_q_3 ( 42 ) |
 | SPELL/USDT | 2027-01-01 13:35 | 2027-01-01 17:35 | +2.73 | exit_long_quick_q_3 ( 42 ) |
-| WLD/USDT | 2027-01-01 21:23 | open | +0.00 |  |
+| WLD/USDT | 2027-01-01 21:23 | 2027-01-02 18:42 | +1.24 | exit_profit_long_normal_t_0_1_m ( 6 141 ) |
 | ZAMA/USDT | 2027-01-02 04:28 | open | +0.00 |  |
