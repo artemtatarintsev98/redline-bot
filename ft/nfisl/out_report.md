@@ -1,4 +1,4 @@
-# nfisl (demo) — 2027-01-02 04:19 UTC
+# nfisl (demo) — 2027-01-02 04:45 UTC
 
 **Balance:** 1016.02 USDT (start 1000, +16.02, +1.60%)
 **Closed trades:** 43, wins 41 (95%)
@@ -20,4 +20,4 @@
 | AMP/USDT | 2026-12-31 20:05 | 2027-01-01 00:45 | +2.68 | exit_long_quick_q_3 ( 42 ) |
 | SPELL/USDT | 2027-01-01 13:35 | 2027-01-01 17:35 | +2.73 | exit_long_quick_q_3 ( 42 ) |
 | WLD/USDT | 2027-01-01 21:23 | open | +0.00 |  |
-| ZAMA/USDT | 2027-01-02 04:25 | open | +0.00 |  |
+| ZAMA/USDT | 2027-01-02 04:28 | open | +0.00 |  |
