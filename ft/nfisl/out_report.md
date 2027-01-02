@@ -2,11 +2,10 @@
 
 **Balance:** 1016.02 USDT (start 1000, +16.02, +1.60%)
 **Closed trades:** 43, wins 41 (95%)
-**Open now:** 2
+**Open now:** 3
 
 | Pair | Opened | Closed | Profit | Reason |
 |---|---|---|---|---|
-| ASTER/USDT | 2026-12-04 23:30 | 2026-12-05 02:25 | +0.54 | exit_profit_long_quick_t_0_1_m ( 45 ) |
 | WIN/USDT | 2026-12-09 02:48 | 2026-12-09 05:01 | +0.97 | exit_profit_long_scalp_t_0_1_m ( 163 ) |
 | FF/USDT | 2026-12-09 15:55 | 2026-12-19 11:30 | +5.18 | exit_long_quick_q_6 ( 42 ) |
 | APE/USDT | 2026-12-11 07:10 | 2026-12-11 11:39 | +0.81 | exit_profit_long_tc_t_0_1_m ( 145 ) |
@@ -21,3 +20,4 @@
 | AMP/USDT | 2026-12-31 20:05 | 2027-01-01 00:45 | +2.68 | exit_long_quick_q_3 ( 42 ) |
 | SPELL/USDT | 2027-01-01 13:35 | 2027-01-01 17:35 | +2.73 | exit_long_quick_q_3 ( 42 ) |
 | WLD/USDT | 2027-01-01 21:23 | open | +0.00 |  |
+| ZAMA/USDT | 2027-01-02 04:25 | open | +0.00 |  |
